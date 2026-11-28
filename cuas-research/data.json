@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_daily_run": "2026-11-27T22:15:57Z",
+    "last_daily_run": "2026-11-28T22:15:52Z",
     "last_weekly_run": "2026-11-22T22:12:09Z",
     "schema_version": 1
   },
@@ -2377,6 +2377,28 @@
           "https://babel.ua/en/amp/news/132076-russians-attacked-ukraine-with-155-drones-overnight-over-5-people-injured-in-the-kharkiv-region"
         ],
         "note": "2026-11-26 저녁~11-27 아침(08:00 기준) 공격 기준(우크라이나 공군 발표, 잠정치). 러시아가 샤헤드 계열 등 공격드론 155기로 공격, 이 중 110기 요격·제압(요격률 약 0.71). 피격 27개 지점, 잔해낙하 4개 지점 보고. 제트추진형 드론 수치는 매체 간 상충(일부 보도 83기 vs 일부 보도 51기 — 51기는 요격량 수치와 혼용된 것으로 추정)되어 composition.jet_propelled는 비움. 체르니히우주 니진(Nizhyn)에서 기업시설이 피격돼 사망·부상자 발생(매체별 2~3명 사망·4~5명 부상으로 수치 상이), 하르키우주에서도 5명 이상 부상 보도. 우크라이나 에너지부는 남부·동부 6개 주에서 정전이 발생했다고 발표. 이번 공습 여파로 에스토니아·라트비아가 발트 항공경계임무(Baltic Air Policing) NATO 전투기를 긴급 발진시키고 영공위협경보를 발령(에스토니아 공영방송 ERR 인용). launch_areas는 이번 보도에서 특정되지 않아 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(kyivpost.com/babel.ua/unn.ua/en.h.ua/hromadske.ua 등 DNS 차단), WebSearch 스니펫 교차검증(Kyiv Post/Babel.ua/UNN/h.ua/Hromadske 다수 매체 수치(155/110/27개 지점/4개 잔해낙하지점) 일치)으로 확인."
+      },
+      {
+        "date": "2026-11-28",
+        "attacks_total": 162,
+        "attacks_total_source": "https://www.pravda.com.ua/news/2026/11/28/8065077/",
+        "intercepted_source": "https://lb.ua/society/2026/11/28/784378_rosiya_atakuvala_ukrayinu_162.html",
+        "by_type": {},
+        "composition": {
+          "jet_propelled": {
+            "count": 74,
+            "source": "https://glavcom.ua/country/incidents/letili-162-droni-povitrjani-sili-povidomili-pro-naslidki-nichnoho-udaru-po-ukrajini-1158604.html"
+          }
+        },
+        "launch_areas": ["Oryol", "Millerovo", "Kursk", "Donetsk(점령지)", "Hvardiiske/Crimea(점령지)"],
+        "target_areas": ["Dnipro"],
+        "intercepted": 141,
+        "intercept_rate": 0.87,
+        "sources": [
+          "https://www.pravda.com.ua/news/2026/11/28/8065077/",
+          "https://lb.ua/society/2026/11/28/784378_rosiya_atakuvala_ukrayinu_162.html"
+        ],
+        "note": "2026-11-27 저녁~11-28 아침(08:00 기준) 공격 기준(우크라이나 공군 발표, 잠정치 — 보도 시점 기준 공습 진행 중이었음). 공격드론 162기(샤헤드 계열 중 제트추진형 74기, 게르베라/파로디야 등 포함) 중 141기 요격·제압(요격률 약 0.87). 피격 13개 지점, 잔해낙하 7개 지점. 드니프로(Dnipro)에서 피격으로 부상자 발생 보도. 발사지역: 러시아 오룔·밀레로보·쿠르스크, 피점령 도네츠크 및 크림반도 흐바르디이스케. slovoidilo.ua는 요격량을 110으로 보도했으나 lb.ua/pravda.com.ua/24tv.ua/glavcom.ua 등 다수 매체가 141로 일치해 141을 채택(slovoidilo 수치는 오류로 추정). 환경 네트워크 제약으로 WebFetch 직접 열람 불가, WebSearch 스니펫 교차검증(우크라이나어 다수 매체 URL에 2026-11-28 날짜 명시)으로 확인."
       }
     ],
     "monthly": [
@@ -3230,6 +3252,15 @@
         "source": "https://en.interfax.com.ua/news/general/1238158.html",
         "source_name": "Interfax-Ukraine",
         "significance": "DELTA가 우크라이나 자국군 운용체계를 넘어 나토 회원국(독일)의 자체 전력 통합 후보로 검토되는 최초의 공개 사례로, 우크라이나發 C4I 기술의 서방 역수출 가능성을 보여주는 전환점."
+      },
+      {
+        "date": "2026-11-25",
+        "system": "Blysk(Carmine Sky, 지향성에너지/레이저)",
+        "event_type": "신규 시험",
+        "detail": "우크라이나 방산기업 Carmine Sky가 개발한 4kW급 지향성에너지(레이저) 요격체계 'Blysk'가 국가 중요기반시설 방호 임무 중 러시아의 제트추진 게란(Geran-4)급 드론 1기를 요격·격추(2026-11-25 공개된 21초 영상 기준, 유효 교전거리 약 1km). 대통령실 자문관 Serhii 'Flash' Beskrestnov가 제트추진 샤헤드/게란을 레이저로 격추한 세계 최초 사례라고 발표했으나, 국방부나 외부 기관의 독립적 검증은 아직 없음. 우크라이나 국가 '프라이빗 에어 디펜스(Private Air Defense)' 프로그램 및 Brave1의 지원을 받아 개발됨. Beskrestnov는 \"레이저의 양산을 논하기엔 아직 이르다\"고 밝힘.",
+        "source": "https://euromaidanpress.com/2026/11/25/for-the-first-time-ukrainian-laser-shoots-down-russian-jet-drone-presidential-defense-tech-adviser-says-mass-production-too-early-he-adds/",
+        "source_name": "Euromaidan Press (Bloomberg/Forbes/Kyiv Post/dronexl 등 다수 매체 교차보도)",
+        "significance": "기존 STING/BAGNET 등 운동에너지(충돌형) 요격드론 중심이던 우크라이나 대드론 체계에, 최고속도 약 500km/h급 제트추진 드론을 대상으로 한 지향성에너지(레이저) 요격의 세계 최초 실전 성공 사례가 보고되어 — 아직 시험단계이나 — 신규 요격 방식 도입 가능성을 시사."
       }
     ]
   },
