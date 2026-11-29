@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_daily_run": "2026-11-28T22:15:52Z",
+    "last_daily_run": "2026-11-29T22:17:08Z",
     "last_weekly_run": "2026-11-29T22:11:14Z",
     "schema_version": 1
   },
@@ -2399,6 +2399,24 @@
           "https://lb.ua/society/2026/11/28/784378_rosiya_atakuvala_ukrayinu_162.html"
         ],
         "note": "2026-11-27 저녁~11-28 아침(08:00 기준) 공격 기준(우크라이나 공군 발표, 잠정치 — 보도 시점 기준 공습 진행 중이었음). 공격드론 162기(샤헤드 계열 중 제트추진형 74기, 게르베라/파로디야 등 포함) 중 141기 요격·제압(요격률 약 0.87). 피격 13개 지점, 잔해낙하 7개 지점. 드니프로(Dnipro)에서 피격으로 부상자 발생 보도. 발사지역: 러시아 오룔·밀레로보·쿠르스크, 피점령 도네츠크 및 크림반도 흐바르디이스케. slovoidilo.ua는 요격량을 110으로 보도했으나 lb.ua/pravda.com.ua/24tv.ua/glavcom.ua 등 다수 매체가 141로 일치해 141을 채택(slovoidilo 수치는 오류로 추정). 환경 네트워크 제약으로 WebFetch 직접 열람 불가, WebSearch 스니펫 교차검증(우크라이나어 다수 매체 URL에 2026-11-28 날짜 명시)으로 확인."
+      },
+      {
+        "date": "2026-11-29",
+        "attacks_total": 140,
+        "attacks_total_source": "https://www.irishtimes.com/world/europe/2026/11/29/russian-attacks-kill-at-least-four-in-ukraine",
+        "intercepted_source": "https://www.irishtimes.com/world/europe/2026/11/29/russian-attacks-kill-at-least-four-in-ukraine",
+        "by_type": {},
+        "composition": {},
+        "launch_areas": [],
+        "target_areas": ["Odesa"],
+        "intercepted": 101,
+        "intercept_rate": 0.721,
+        "sources": [
+          "https://www.irishtimes.com/world/europe/2026/11/29/russian-attacks-kill-at-least-four-in-ukraine",
+          "https://www.foxnews.com/world/russia-ukraine-trade-massive-drone-barrages-killing-4-us-peace-talks-continue",
+          "https://www.etvbharat.com/en/international/russian-attacks-kill-many-in-ukraine-as-moscow-says-it-downed-over-1000-drones-again-enn26112903188"
+        ],
+        "note": "2026-11-28 저녁~11-29 아침 공격 기준(우크라이나 공군 발표를 인용한 Irish Times/Fox News/ETV Bharat 등 복수 영어권 매체 보도, '일요일 발표 잠정치'로 명시 — 추후 수치 변동 가능). 러시아가 드론 140기를 발사, 우크라이나 공군이 101기를 요격·제압(요격률 약 0.72)했다고 보도. 오데사에서 드론 공격으로 14층 아파트 4~5층에 화재가 발생해 여성 1명 사망, 3명 부상. 전국적으로는 최소 3~4명 사망·20명 이상 부상(매체 간 사망자 수 3명/4명으로 약간 상이). 같은 날 러시아 국방부는 우크라이나가 발사한 드론 1,017기를 러시아 19개 주 및 피점령 크림반도 상공에서 요격했다고 주장(발사량 미공개), 벨고로드주에서는 우크라이나 드론 공격으로 1명 사망·6명 부상 보도. 발사지역은 이번 보도에서 특정되지 않아 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(irishtimes.com/foxnews.com/etvbharat.com 등 DNS 차단), WebSearch 스니펫 교차검증(복수 영어권 매체 140/101 수치 일치)으로 확인 — 우크라이나어 1차 출처(공군 텔레그램, lb.ua/pravda.com.ua 등)는 이번 실행에서 해당 날짜 기사를 특정하지 못해 미인용(확인 시 재검증 필요)."
       }
     ],
     "monthly": [
