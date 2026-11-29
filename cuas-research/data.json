@@ -1,7 +1,7 @@
 {
   "meta": {
     "last_daily_run": "2026-11-28T22:15:52Z",
-    "last_weekly_run": "2026-11-22T22:12:09Z",
+    "last_weekly_run": "2026-11-29T22:11:14Z",
     "schema_version": 1
   },
   "geran_drones": {
@@ -3261,6 +3261,15 @@
         "source": "https://euromaidanpress.com/2026/11/25/for-the-first-time-ukrainian-laser-shoots-down-russian-jet-drone-presidential-defense-tech-adviser-says-mass-production-too-early-he-adds/",
         "source_name": "Euromaidan Press (Bloomberg/Forbes/Kyiv Post/dronexl 등 다수 매체 교차보도)",
         "significance": "기존 STING/BAGNET 등 운동에너지(충돌형) 요격드론 중심이던 우크라이나 대드론 체계에, 최고속도 약 500km/h급 제트추진 드론을 대상으로 한 지향성에너지(레이저) 요격의 세계 최초 실전 성공 사례가 보고되어 — 아직 시험단계이나 — 신규 요격 방식 도입 가능성을 시사."
+      },
+      {
+        "date": "2026-11-09",
+        "system": "C4I (美 연방 5부처 대드론 MOU)",
+        "event_type": "체계 구축",
+        "detail": "백악관 '미국 영공주권 회복 태스크포스(Task Force to Restore American Airspace Sovereignty)' 주도로 국방부(DoW)·교통부(DOT)·국토안보부(DHS)·에너지부(DOE)·법무부(DOJ) 5개 연방부처가 2026-11-09 대드론(C-UAS) 기술의 평가·시험·배치를 가속화하기 위한 양해각서(MOU)에 서명. FAA가 신규 대드론체계에 대한 공식 항공안전검토(safety review)를 수행하고, 연구개발·시험평가(RDT&E) 과정에서 DOT·FAA·FCC 요건과 시험데이터를 함께 검토하는 절차를 수립했다. JIATF-401이 지원 기관으로 참여.",
+        "source": "https://www.transportation.gov/briefing-room/trump-administration-deepens-interagency-collaboration-protect-nations-skies-unmanned",
+        "source_name": "US DOT",
+        "significance": "미국 내 대드론 기술의 연방 부처간 평가·배치 절차가 국방·교통·안보·에너지·법무 5개 부처 간 공식 협정으로 처음 통합되어, 민군 공역에서의 C-UAS 신속 도입 체계가 한층 구체화됨"
       }
     ]
   },
@@ -3615,6 +3624,36 @@
         "summary": "이벤트 카메라(event camera)로 드론 프로펠러의 주기적 미세운동(micro-motion)을 포착해 장거리에서 드론을 탐지하는 시스템. 기존 RGB 비전 기반 탐지보다 더 먼 거리에서 작은 표적을 식별할 수 있다고 주장.",
         "link": "https://arxiv.org/pdf/2606.11285",
         "significance": "일반 RGB 카메라의 해상도·프레임레이트 한계를 이벤트 센싱(시공간 이벤트 기반)으로 우회해 장거리 소형 드론 탐지를 시도한 사례로, AI Vision 기반 탐지의 센서 하드웨어 다변화 흐름을 보여줌."
+      },
+      {
+        "date": "2026-09",
+        "title": "Controller-Only False Confirmation in Passive RF UAV Link Detection",
+        "authors": "미상 (저자명 확인 안됨)",
+        "venue": "arXiv (2609.25294)",
+        "topic": "RF/Radar",
+        "summary": "2.4GHz/5.8GHz 대역에서 USRP B210 수신기 2대로 상용 드론 3종을 대상으로 에너지 기반 패시브 RF 탐지기를 평가. 연계(linked)-배경(background) 구분에서는 균형정확도 0.992를 기록했으나, 조종기만 켜져있고 드론과 연결되지 않은 '컨트롤러 단독' 상황을 드론 연계로 오판하는 비율이 60건 중 30건(0.500)에 달함을 확인.",
+        "link": "https://arxiv.org/abs/2609.25294",
+        "significance": "기존 패시브 RF 탐지 연구가 주로 보고하는 '연계 대 배경' 정확도만으로는 실전에서 흔한 '조종기만 송신, 드론 비행 없음' 오탐 유형을 전혀 포착하지 못함을 실측으로 입증 — 대드론 RF 탐지체계의 오경보율 평가 기준에 새로운 지표(컨트롤러 단독 오확인율)가 필요함을 제시"
+      },
+      {
+        "date": "2026-10",
+        "title": "Autonomous fixed-wing interception using reinforcement learning",
+        "authors": "Daan van Hamersveld, Ewoud Smeur, Iurii Kriachko",
+        "venue": "arXiv (2610.37470)",
+        "topic": "자율요격",
+        "summary": "단안(monocular) 비전 입력을 필터링해 액추에이터 명령을 직접 출력하는 신경망 제어기로 고정익 요격기를 제어. 시뮬레이션에서 대부분의 조건에서 고전적 유도기법(classical guidance)을 능가했으며, 실제 비행시험에서 기동하는 고정익 표적을 성공적으로 요격.",
+        "link": "https://arxiv.org/abs/2610.37470",
+        "significance": "자율요격 분야의 다수 선행연구가 시뮬레이션에 머무는 것과 달리, 비전 기반 강화학습 유도 정책을 실제 고정익 항공기에 탑재해 기동 표적 요격까지 실비행으로 입증한 사례"
+      },
+      {
+        "date": "2026-11",
+        "title": "A2A-UAV: A Multimodal Air-to-Air Dataset for UAV Detection and Identification",
+        "authors": "Hongtao Liang 외 (Fuhui Zhou, Qihui Wu 등 포함 총 9인)",
+        "venue": "arXiv (2611.21311)",
+        "topic": "AI Vision",
+        "summary": "기존 공개 UAV 데이터셋 대부분이 지상 고정 시점에서 촬영되고 영상 또는 RF 중 한 모달리티만 다루는 한계를 지적하며, 공대공(air-to-air) 시점에서 RGB·파노라마·열화상·RF 시간-주파수 영상·레이더 포인트클라우드를 시간 정렬한 10만 5,294개 샘플, 20만 9,539개 바운딩박스를 수동 라벨링·교차검증해 공개.",
+        "link": "https://arxiv.org/abs/2611.21311",
+        "significance": "지상 고정 시점·단일 모달리티 위주였던 기존 안티드론 비전 데이터셋의 한계를 넘어, 공대공 다중 모달(RGB/열화상/RF/레이더) 시간정렬 데이터를 최초로 제공 — 소형 드론 대 드론(요격드론 탑재 센서 등) 탐지·식별 연구에 직접 활용 가능"
       }
     ]
   }
