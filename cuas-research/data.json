@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_daily_run": "2026-11-29T22:17:08Z",
+    "last_daily_run": "2026-11-30T22:15:42Z",
     "last_weekly_run": "2026-11-29T22:11:14Z",
     "schema_version": 1
   },
@@ -2417,6 +2417,23 @@
           "https://www.etvbharat.com/en/international/russian-attacks-kill-many-in-ukraine-as-moscow-says-it-downed-over-1000-drones-again-enn26112903188"
         ],
         "note": "2026-11-28 저녁~11-29 아침 공격 기준(우크라이나 공군 발표를 인용한 Irish Times/Fox News/ETV Bharat 등 복수 영어권 매체 보도, '일요일 발표 잠정치'로 명시 — 추후 수치 변동 가능). 러시아가 드론 140기를 발사, 우크라이나 공군이 101기를 요격·제압(요격률 약 0.72)했다고 보도. 오데사에서 드론 공격으로 14층 아파트 4~5층에 화재가 발생해 여성 1명 사망, 3명 부상. 전국적으로는 최소 3~4명 사망·20명 이상 부상(매체 간 사망자 수 3명/4명으로 약간 상이). 같은 날 러시아 국방부는 우크라이나가 발사한 드론 1,017기를 러시아 19개 주 및 피점령 크림반도 상공에서 요격했다고 주장(발사량 미공개), 벨고로드주에서는 우크라이나 드론 공격으로 1명 사망·6명 부상 보도. 발사지역은 이번 보도에서 특정되지 않아 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(irishtimes.com/foxnews.com/etvbharat.com 등 DNS 차단), WebSearch 스니펫 교차검증(복수 영어권 매체 140/101 수치 일치)으로 확인 — 우크라이나어 1차 출처(공군 텔레그램, lb.ua/pravda.com.ua 등)는 이번 실행에서 해당 날짜 기사를 특정하지 못해 미인용(확인 시 재검증 필요)."
+      },
+      {
+        "date": "2026-11-30",
+        "attacks_total": 139,
+        "attacks_total_source": "https://en.interfax.com.ua/news/general/1244213.html",
+        "intercepted_source": "https://en.interfax.com.ua/news/general/1244213.html",
+        "by_type": {},
+        "composition": {},
+        "launch_areas": [],
+        "target_areas": ["Zaporizhzhia", "Odesa", "Kharkiv"],
+        "intercepted": 104,
+        "intercept_rate": 0.748,
+        "sources": [
+          "https://en.interfax.com.ua/news/general/1244213.html",
+          "https://kyivindependent.com/russian-attacks-kill-5-injure-57-across-ukraine-over-past-day-as-russian-drone-strikes-7-kilometers-from-polish-border/"
+        ],
+        "note": "2026-11-29 저녁~11-30 아침 공격 기준(우크라이나군 발표, 잠정치). 공격드론 139기 중 104기 요격·제압(요격률 약 0.75), 피격 22개 지점 보고(Interfax-Ukraine). 자포리자에서 항공유도폭탄·드론 공격으로 아동 2명 포함 민간인 9~10명 부상(매체별 수치 상이), 오데사에서는 드론이 주거단지와 창고를 타격, 하르키우주에서는 13개 지역이 공격받아 9명 부상(폴란드 의료지원단 차량도 드론에 피격). 여러 지역 고압변전소 피격, 피해가 전국 12개 주에서 확인됨. Kyiv Independent는 전국적으로 지난 24시간 동안 최소 5명 사망·57명 부상으로 집계. by_type(기종별 구분)·jet_propelled·missiles 수치는 확인된 출처에 명시되지 않아 비움. launch_areas는 이번 보도에서 구체적으로 특정되지 않아 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(interfax.com.ua/kyivindependent.com/h.ua/menafn.com 등 DNS 차단 또는 미해결), WebSearch 스니펫 교차검증(Interfax-Ukraine/Kyiv Independent/h.ua/menafn.com/ua.news/NV.ua 다수 매체 104/139 수치 일치)으로 확인."
       }
     ],
     "monthly": [
