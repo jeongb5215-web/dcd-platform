@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_daily_run": "2026-11-30T22:15:42Z",
+    "last_daily_run": "2026-12-01T22:15:01Z",
     "last_weekly_run": "2026-11-29T22:11:14Z",
     "schema_version": 1
   },
@@ -2434,6 +2434,23 @@
           "https://kyivindependent.com/russian-attacks-kill-5-injure-57-across-ukraine-over-past-day-as-russian-drone-strikes-7-kilometers-from-polish-border/"
         ],
         "note": "2026-11-29 저녁~11-30 아침 공격 기준(우크라이나군 발표, 잠정치). 공격드론 139기 중 104기 요격·제압(요격률 약 0.75), 피격 22개 지점 보고(Interfax-Ukraine). 자포리자에서 항공유도폭탄·드론 공격으로 아동 2명 포함 민간인 9~10명 부상(매체별 수치 상이), 오데사에서는 드론이 주거단지와 창고를 타격, 하르키우주에서는 13개 지역이 공격받아 9명 부상(폴란드 의료지원단 차량도 드론에 피격). 여러 지역 고압변전소 피격, 피해가 전국 12개 주에서 확인됨. Kyiv Independent는 전국적으로 지난 24시간 동안 최소 5명 사망·57명 부상으로 집계. by_type(기종별 구분)·jet_propelled·missiles 수치는 확인된 출처에 명시되지 않아 비움. launch_areas는 이번 보도에서 구체적으로 특정되지 않아 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(interfax.com.ua/kyivindependent.com/h.ua/menafn.com 등 DNS 차단 또는 미해결), WebSearch 스니펫 교차검증(Interfax-Ukraine/Kyiv Independent/h.ua/menafn.com/ua.news/NV.ua 다수 매체 104/139 수치 일치)으로 확인."
+      },
+      {
+        "date": "2026-12-01",
+        "attacks_total": 105,
+        "attacks_total_source": "https://www.pravda.com.ua/eng/news/2026/12/01/8065456",
+        "intercepted_source": "https://www.pravda.com.ua/eng/news/2026/12/01/8065456",
+        "by_type": {},
+        "composition": { "jet_propelled": { "count": 86, "source": "https://www.pravda.com.ua/eng/news/2026/12/01/8065456" } },
+        "launch_areas": [],
+        "target_areas": [],
+        "intercepted": 76,
+        "intercept_rate": 0.724,
+        "sources": [
+          "https://www.pravda.com.ua/eng/news/2026/12/01/8065456",
+          "https://www.ukrinform.net/rubric-ato/4190273-air-defense-forces-down-76-of-105-russian-drones-launched-at-ukraine-overnight.html"
+        ],
+        "note": "2026-11-30 18시경~12-01 아침(08:00 기준) 공격 기준(우크라이나 공군 발표, 잠정치). 러시아가 샤헤드 공격드론 105기(이 중 제트추진형 86기로 명시 보도, jet_propelled에 기록) 및 게르베라·파로디야(기만체)형 드론으로 공격, 이 중 76기 요격·제압(요격률 약 0.72) — 요격된 76기 중 57기가 제트추진형 샤헤드였다고 보도됨(jet_propelled 필드에는 요격량 하위항목이 없어 note로만 기록). 피격 16개 지점 보고. 발사지역·목표지역·by_type(기종별 완전 구분)은 확인된 출처에 구체적으로 특정되지 않아 비움."
       }
     ],
     "monthly": [
@@ -2464,6 +2481,20 @@
           "missile_days_with_data": 5
         },
         "note": "2026-10-01~10-31 daily 데이터 기준 합산(31일 전체 수집). composition은 jet_propelled/missiles 수치가 명확히 보도된 날짜만 합산한 것으로 jet_propelled 22일분, missiles 5일분 — 전수조사 아님 [2026-11-05 추가] 우크라이나군 총참모부가 2026-11-02 발표한 10월 전체 공식 집계(샤헤드-131/136+238 계열 드론에 한정)는 발사 6,473기·격추 4,859기(요격률 약 75%)로, 본 집계(공군 일일 발표 attacks_total 단순합산, 기종 제한 없음) 5,283기/4,453기(0.843)와 수치가 상이함 — 집계 범위·기준(총참모부: 샤헤드 계열 드론 월간 전수집계 vs 본 집계: 공군 일일 발표치 단순합산, 일부 미사일 혼입 가능)이 서로 달라 직접 비교는 어려우나 교차검증용으로 병기, status: 검증 필요에 준함. 출처: https://news.liga.net/en/politics/news/ukraine-downs-two-out-of-three-jet-powered-shaheds-general-staff-says"
+      },
+      {
+        "month": "2026-11",
+        "attacks_total": 5163,
+        "intercepted_total": 4271,
+        "intercept_rate": 0.83,
+        "composition": {
+          "jet_propelled_total": 1401,
+          "jet_days_with_data": 18,
+          "missiles_total": 59,
+          "missiles_intercepted_total": 49,
+          "missile_days_with_data": 1
+        },
+        "note": "2026-11-01~11-30 daily 데이터 기준 합산(30일 중 27일분 수집 — 11-08/11-19/11-25 미수집, 이 날짜들은 합계에서 제외됨). composition은 jet_propelled/missiles 수치가 명확히 보도된 날짜만 합산한 것으로 jet_propelled 18일분, missiles 1일분 — 전수조사 아님"
       }
     ]
   },
