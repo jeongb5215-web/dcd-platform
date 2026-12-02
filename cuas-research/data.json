@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_daily_run": "2026-12-01T22:15:01Z",
+    "last_daily_run": "2026-12-02T22:17:00Z",
     "last_weekly_run": "2026-11-29T22:11:14Z",
     "schema_version": 1
   },
@@ -2451,6 +2451,25 @@
           "https://www.ukrinform.net/rubric-ato/4190273-air-defense-forces-down-76-of-105-russian-drones-launched-at-ukraine-overnight.html"
         ],
         "note": "2026-11-30 18시경~12-01 아침(08:00 기준) 공격 기준(우크라이나 공군 발표, 잠정치). 러시아가 샤헤드 공격드론 105기(이 중 제트추진형 86기로 명시 보도, jet_propelled에 기록) 및 게르베라·파로디야(기만체)형 드론으로 공격, 이 중 76기 요격·제압(요격률 약 0.72) — 요격된 76기 중 57기가 제트추진형 샤헤드였다고 보도됨(jet_propelled 필드에는 요격량 하위항목이 없어 note로만 기록). 피격 16개 지점 보고. 발사지역·목표지역·by_type(기종별 완전 구분)은 확인된 출처에 구체적으로 특정되지 않아 비움."
+      },
+      {
+        "date": "2026-12-02",
+        "attacks_total": 77,
+        "attacks_total_source": "https://en.h.ua/2026/12/02/russia-overnight-drone-attack-57-of-77-drones-neutralized",
+        "intercepted_source": "https://en.h.ua/2026/12/02/russia-overnight-drone-attack-57-of-77-drones-neutralized",
+        "by_type": {},
+        "composition": { "jet_propelled": { "count": 35, "source": "https://en.lb.ua/news/2026/12/02/52528_ukrainian_air_force_russia.html" } },
+        "launch_areas": ["Oryol", "Millerovo", "Bryansk", "Hvardiiske(러시아 점령 크림반도)"],
+        "target_areas": ["Dnipropetrovska", "Odesa", "Kyiv"],
+        "intercepted": 57,
+        "intercept_rate": 0.74,
+        "sources": [
+          "https://en.h.ua/2026/12/02/russia-overnight-drone-attack-57-of-77-drones-neutralized",
+          "https://www.yahoo.com/news/world/articles/russia-launches-over-77-drones-065100277.html",
+          "https://en.lb.ua/news/2026/12/02/52528_ukrainian_air_force_russia.html",
+          "https://www.ukrinform.net/rubric-ato/4191051-russia-attacks-kyiv-with-29-jetpowered-drones-on-december-2-air-force.html"
+        ],
+        "note": "2026-12-01 저녁~12-02 아침 공격 기준(우크라이나 공군 발표를 인용한 h.ua, Yahoo(통신사 전재) 보도). 러시아가 드론 77기를 발사(발사지역: Oryol·Millerovo·Bryansk·러시아 점령 크림반도 Hvardiiske), 우크라이나 공군이 57기를 요격·제압(요격률 약 0.74)했다고 보도. 피격 12개 지점 발생, 드니프로페트로우스크주에서 2명 사망, 오데사주에서는 드론 공격으로 창고에 화재가 발생. 이와 별도로 같은 날(12/2) 07:00~18:30 사이 러시아가 제트추진 공격드론 35기로 '거의 전부 키이우를 향한' 주간(낮) 공격을 별도로 실시(공군 발표, lb.ua/Ukrinform 보도) — 이 중 29기가 13:00~18:00 사이 키이우 상공에서 포착·대응된 것으로 Ukrinform이 별도 보도(해당 29/35기 수치는 attacks_total(77, 야간 기준)과 별개의 주간 전개로 상호 합산하지 않음, composition.jet_propelled에 35기로 기록). 공군은 해당 드론들이 Geran-5와 유사한 비행 특성(순항미사일형 궤적)을 보인다고 밝힘. 키이우 도심(국립오페라극장 인근 포함)과 주거지역·에너지시설이 피격되어 키이우에서만 사망자 8~10명(매체별 상이: Zelensky/Klitschko 8명, 이후 집계 10명, UNIAN 9명)이 발생했고, 전국적으로는 내무장관 Vyhivskyi 발표 기준 24명 사망·90명 이상 부상(14개 주)으로 보도됨(Kyiv Post 'Russian Jet Drones Kill 10 in Kyiv as Attacks Kill 24 Nationwide'). 이번 주간 공격은 제트추진 드론만으로 단일 도시(키이우)를 표적으로 한 공격 중 최대 규모·최대 피해 사례로 평가되나, 야간 공격(77기)과는 별도의 보고 주기여서 attacks_total에는 미포함 — 12/3 공군 종합 발표 시 교차검증 필요. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(h.ua/lb.ua/ukrinform.net/yahoo.com/aljazeera.com 등 DNS 차단), WebSearch 스니펫 교차검증(복수 매체 77/57, 35/29 수치 일치)으로 확인."
       }
     ],
     "monthly": [
