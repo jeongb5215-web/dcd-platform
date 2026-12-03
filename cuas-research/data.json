@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_daily_run": "2026-12-02T22:17:00Z",
+    "last_daily_run": "2026-12-03T22:15:31Z",
     "last_weekly_run": "2026-11-29T22:11:14Z",
     "schema_version": 1
   },
@@ -2470,6 +2470,23 @@
           "https://www.ukrinform.net/rubric-ato/4191051-russia-attacks-kyiv-with-29-jetpowered-drones-on-december-2-air-force.html"
         ],
         "note": "2026-12-01 저녁~12-02 아침 공격 기준(우크라이나 공군 발표를 인용한 h.ua, Yahoo(통신사 전재) 보도). 러시아가 드론 77기를 발사(발사지역: Oryol·Millerovo·Bryansk·러시아 점령 크림반도 Hvardiiske), 우크라이나 공군이 57기를 요격·제압(요격률 약 0.74)했다고 보도. 피격 12개 지점 발생, 드니프로페트로우스크주에서 2명 사망, 오데사주에서는 드론 공격으로 창고에 화재가 발생. 이와 별도로 같은 날(12/2) 07:00~18:30 사이 러시아가 제트추진 공격드론 35기로 '거의 전부 키이우를 향한' 주간(낮) 공격을 별도로 실시(공군 발표, lb.ua/Ukrinform 보도) — 이 중 29기가 13:00~18:00 사이 키이우 상공에서 포착·대응된 것으로 Ukrinform이 별도 보도(해당 29/35기 수치는 attacks_total(77, 야간 기준)과 별개의 주간 전개로 상호 합산하지 않음, composition.jet_propelled에 35기로 기록). 공군은 해당 드론들이 Geran-5와 유사한 비행 특성(순항미사일형 궤적)을 보인다고 밝힘. 키이우 도심(국립오페라극장 인근 포함)과 주거지역·에너지시설이 피격되어 키이우에서만 사망자 8~10명(매체별 상이: Zelensky/Klitschko 8명, 이후 집계 10명, UNIAN 9명)이 발생했고, 전국적으로는 내무장관 Vyhivskyi 발표 기준 24명 사망·90명 이상 부상(14개 주)으로 보도됨(Kyiv Post 'Russian Jet Drones Kill 10 in Kyiv as Attacks Kill 24 Nationwide'). 이번 주간 공격은 제트추진 드론만으로 단일 도시(키이우)를 표적으로 한 공격 중 최대 규모·최대 피해 사례로 평가되나, 야간 공격(77기)과는 별도의 보고 주기여서 attacks_total에는 미포함 — 12/3 공군 종합 발표 시 교차검증 필요. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(h.ua/lb.ua/ukrinform.net/yahoo.com/aljazeera.com 등 DNS 차단), WebSearch 스니펫 교차검증(복수 매체 77/57, 35/29 수치 일치)으로 확인."
+      },
+      {
+        "date": "2026-12-03",
+        "attacks_total": 88,
+        "attacks_total_source": "https://en.lb.ua/news/2026/12/03/52584_russia_launches_88_drones.html",
+        "intercepted_source": "https://en.lb.ua/news/2026/12/03/52584_russia_launches_88_drones.html",
+        "by_type": {},
+        "composition": {},
+        "launch_areas": ["Oryol", "Millerovo", "Bryansk", "Primorsko-Akhtarsk", "Hvardiiske/Crimea(점령지)"],
+        "target_areas": ["Kyiv"],
+        "intercepted": 76,
+        "intercept_rate": 0.864,
+        "sources": [
+          "https://en.lb.ua/news/2026/12/03/52584_russia_launches_88_drones.html",
+          "https://unn.ua/en/news/russia-attacked-ukraine-with-88-drones-air-defense-neutralized-80percent-of-the-jet-powered-ones"
+        ],
+        "note": "2026-12-02 저녁~12-03 아침(08:00 기준) 공격 기준(우크라이나 공군 발표, 잠정치 — 보도 시점 공습이 진행 중이었으며 키이우에서 재차 폭발음 보고됨). 러시아가 드론 88기로 공격(발사지역: 러시아 오룔·밀레로보·브랸스크·프리모르스코아흐타르스크, 피점령 크림반도 흐바르디이스케), 이 중 76기 요격·제압(요격률 약 0.86). UNN은 이 중 제트추진형 드론의 약 80%가 요격됐다고 보도했으나 제트추진형의 발사·요격 절대수치는 명시되지 않아 composition.jet_propelled는 비움(정확한 정수 미확인). 피격 11개 지점, 잔해낙하 4개 지점 보고. 이와 별도로 전날(12/2) 낮 동안 키이우 지하철역 인근 쇼핑몰이 드론에 피격돼 4명이 사망(최근 3일 내 세 번째 낮 시간대 공격으로 보도)했으나, 이는 기존 2026-12-02 로그에 이미 기록된 전국 '24명 사망·90명 이상 부상' 집계에 포함된 사건으로 판단되어 별도 항목으로 중복 기록하지 않음(참고용 언급). 환경 네트워크 제약으로 WebFetch 직접 열람 불가(lb.ua/unn.ua 등 DNS 차단), WebSearch 스니펫 교차검증(en.lb.ua·unn.ua 등 복수 매체 88/76 수치 및 발사지역 일치)으로 확인 — 공습 진행 중 시점의 잠정치라 12/4 공군 종합 발표 시 재검증 필요."
       }
     ],
     "monthly": [
@@ -3355,6 +3372,15 @@
         "source": "https://www.transportation.gov/briefing-room/trump-administration-deepens-interagency-collaboration-protect-nations-skies-unmanned",
         "source_name": "US DOT",
         "significance": "미국 내 대드론 기술의 연방 부처간 평가·배치 절차가 국방·교통·안보·에너지·법무 5개 부처 간 공식 협정으로 처음 통합되어, 민군 공역에서의 C-UAS 신속 도입 체계가 한층 구체화됨"
+      },
+      {
+        "date": "2026-11-23",
+        "system": "델타체계(DELTA) - 독일 공식 접근권(의향서 서명)",
+        "event_type": "체계 구축",
+        "detail": "우크라이나 국방장관 흠라라(Khmara)와 독일 국방장관 보리스 피스토리우스가 2026-11-23 베를린에서 DELTA 전장지휘통제체계의 개발·구현·활용 협력에 관한 의향서(Letter of Intent)에 서명, 독일이 DELTA 접근권을 부여받는 최초의 해외 파트너국이 됨(발표는 2026-11-24, 기존 2026-11-17 로그의 '도입 검토' 단계에서 공식 서명으로 진전). 우크라이나의 실제 전투·작전 데이터는 이번 접근권 범위에서 제외되며, 독일은 자체 병력용으로 소프트웨어를 운용·커스터마이징하고 'Brave Germany' 프로그램을 통해 추가 개발 자금을 지원할 계획. 가격·도입 시점은 공개되지 않았고 독일군 수뇌부는 DELTA를 '통째로' 도입할 수는 없다고 밝힘.",
+        "source": "https://www.kmu.gov.ua/en/news/nimechchyna-stane-pershoiu-krainoiu-iakii-ukraina-nadast-dostup-do-delta",
+        "source_name": "우크라이나 내각 공식발표(kmu.gov.ua) / 국방부(mod.gov.ua) / Interfax-Ukraine",
+        "significance": "DELTA가 우크라이나 자체 운용 단계를 넘어 최초로 해외(NATO 회원국) 군에 공식 이전되는 선례로, 전투데이터 비공유 원칙 하에 서방 C4I 체계와의 상호운용성 확대 가능성을 보여줌"
       }
     ]
   },
