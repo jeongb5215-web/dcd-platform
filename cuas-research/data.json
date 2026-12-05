@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_daily_run": "2026-12-03T22:15:31Z",
+    "last_daily_run": "2026-12-05T22:15:49Z",
     "last_weekly_run": "2026-11-29T22:11:14Z",
     "schema_version": 1
   },
@@ -2487,6 +2487,44 @@
           "https://unn.ua/en/news/russia-attacked-ukraine-with-88-drones-air-defense-neutralized-80percent-of-the-jet-powered-ones"
         ],
         "note": "2026-12-02 저녁~12-03 아침(08:00 기준) 공격 기준(우크라이나 공군 발표, 잠정치 — 보도 시점 공습이 진행 중이었으며 키이우에서 재차 폭발음 보고됨). 러시아가 드론 88기로 공격(발사지역: 러시아 오룔·밀레로보·브랸스크·프리모르스코아흐타르스크, 피점령 크림반도 흐바르디이스케), 이 중 76기 요격·제압(요격률 약 0.86). UNN은 이 중 제트추진형 드론의 약 80%가 요격됐다고 보도했으나 제트추진형의 발사·요격 절대수치는 명시되지 않아 composition.jet_propelled는 비움(정확한 정수 미확인). 피격 11개 지점, 잔해낙하 4개 지점 보고. 이와 별도로 전날(12/2) 낮 동안 키이우 지하철역 인근 쇼핑몰이 드론에 피격돼 4명이 사망(최근 3일 내 세 번째 낮 시간대 공격으로 보도)했으나, 이는 기존 2026-12-02 로그에 이미 기록된 전국 '24명 사망·90명 이상 부상' 집계에 포함된 사건으로 판단되어 별도 항목으로 중복 기록하지 않음(참고용 언급). 환경 네트워크 제약으로 WebFetch 직접 열람 불가(lb.ua/unn.ua 등 DNS 차단), WebSearch 스니펫 교차검증(en.lb.ua·unn.ua 등 복수 매체 88/76 수치 및 발사지역 일치)으로 확인 — 공습 진행 중 시점의 잠정치라 12/4 공군 종합 발표 시 재검증 필요."
+      },
+      {
+        "date": "2026-12-04",
+        "attacks_total": 71,
+        "attacks_total_source": "https://www.ukrinform.net/rubric-ato/4191581-air-defenses-intercept-44-of-71-russian-drones-launched-against-ukraine-overnight.html",
+        "intercepted_source": "https://www.ukrinform.net/rubric-ato/4191581-air-defenses-intercept-44-of-71-russian-drones-launched-against-ukraine-overnight.html",
+        "by_type": {},
+        "composition": { "jet_propelled": { "count": 51, "source": "https://nationalsecurityjournal.org/something-strange-just-happened-in-the-ukraine-war-russia-fired-fewer-drones-in-one-night-but-51-of-the-71-were-jet-powered/" } },
+        "launch_areas": ["Oryol", "Millerovo", "Hvardiiske/Crimea(점령지)"],
+        "target_areas": [],
+        "intercepted": 44,
+        "intercept_rate": 0.62,
+        "sources": [
+          "https://www.ukrinform.net/rubric-ato/4191581-air-defenses-intercept-44-of-71-russian-drones-launched-against-ukraine-overnight.html",
+          "https://www.pravda.com.ua/eng/news/2026/12/04/8066011/"
+        ],
+        "note": "2026-12-03 저녁~12-04 아침(08:00 기준) 공격 기준(우크라이나 공군 발표, 잠정치). 러시아가 샤헤드계열 등 공격드론 71기로 공격(발사지역: 러시아 오룔·밀레로보, 피점령 크림반도 흐바르디이스케), 이 중 44기 요격·제압(요격률 약 0.62). 직전 며칠(77/88기)보다 발사량은 줄었으나 제트추진형 비중이 71기 중 51기(약 72%)로 크게 증가했다고 복수 매체(nationalsecurityjournal.org, archyde.com) 보도 — 요격된 44기 중에서도 39기가 제트추진형이었다고 보도됨(jet_propelled 필드에는 요격량 하위항목이 없어 note로만 기록). 공습 당시 최대 10기가 우크라이나 영공에 잔류 중이었다고 보도. target_areas는 확인된 출처에 구체적으로 특정되지 않아 비움 — 같은 주(12/1~12/3) 연속된 낮 시간대 드론 공격(키이우 오아시스 쇼핑몰 피격 등)은 기존 2026-12-02/12-03 로그에 이미 별도 기록되어 있어 중복 기재하지 않음. 환경 네트워크 제약으로 WebFetch 직접 열람 불가, WebSearch 스니펫 교차검증(ukrinform.net·pravda.com.ua·nationalsecurityjournal.org·archyde.com 등 복수 매체 44/71, 51기 제트추진 수치 일치)으로 확인."
+      },
+      {
+        "date": "2026-12-05",
+        "attacks_total": 123,
+        "attacks_total_source": "https://censor.net/en/news/4037191/enemy-attacked-using-ballistic-missiles-kh-101-missiles-and-123-drones-air-defense-forces-shot-down",
+        "intercepted_source": "https://censor.net/en/news/4037191/enemy-attacked-using-ballistic-missiles-kh-101-missiles-and-123-drones-air-defense-forces-shot-down",
+        "by_type": {},
+        "composition": {
+          "jet_propelled": { "count": 105, "source": "https://en.lb.ua/news/2026/12/05/52964_russia_strikes_ukraine_ballistic.html" },
+          "missiles": { "count": 25, "intercepted": 25, "types": ["Kh-101"], "source": "https://censor.net/en/news/4037191/enemy-attacked-using-ballistic-missiles-kh-101-missiles-and-123-drones-air-defense-forces-shot-down" }
+        },
+        "launch_areas": ["Bryansk(이스칸데르-M 등 탄도미사일)", "Kursk(탄도미사일)", "Vologda(Kh-101 순항미사일 공중발사)"],
+        "target_areas": ["Kyiv", "Kaniv", "Kharkivska(에너지시설)", "Dnipropetrovska(에너지시설)", "Kirovohradska(석유가스시설)"],
+        "intercepted": 92,
+        "intercept_rate": 0.748,
+        "sources": [
+          "https://censor.net/en/news/4037191/enemy-attacked-using-ballistic-missiles-kh-101-missiles-and-123-drones-air-defense-forces-shot-down",
+          "https://en.lb.ua/news/2026/12/05/52964_russia_strikes_ukraine_ballistic.html",
+          "https://en.h.ua/2026/12/05/russia-missile-drone-attack-ukraine"
+        ],
+        "note": "2026-12-04 저녁~12-05 아침(10:00 기준) 공격 기준(우크라이나 공군 발표, 잠정치). 러시아가 이스칸데르-M·S-400·지르콘 등 탄도미사일과 Kh-101 순항미사일 25기(볼로그다 상공 등에서 공중발사), 공격드론 123기(이 중 105기가 제트추진형으로 명시 보도, jet_propelled에 기록)로 복합 공격. 공군은 Kh-101 순항미사일 25기 전량과 드론 92기(이 중 제트추진형 73기)를 요격·제압했다고 발표(드론 요격률 약 0.75, Kh-101 전량 요격) — missiles 필드에는 발사량·요격량이 모두 명확한 Kh-101만 기록(탄도미사일은 발사 수량이 명시되지 않아 제외, attacks_total·intercepted에도 미포함). 키이우·카니우 등에 탄도미사일 피격, 하르키우·드니프로페트로우스크주 에너지시설, 키로보흐라드주 석유가스시설 피격 등 13개 주(지역)·36개 지점 피격 보고. 사망자 수는 매체별 상이(알자지라 2명, 키이우 시장은 11~17명 부상 보고 등) — 교차검증 미완료. 환경 네트워크 제약으로 WebFetch 직접 열람 불가, WebSearch 스니펫 교차검증(censor.net·en.lb.ua·en.h.ua 등 복수 매체 123/92, 25/25 Kh-101 수치 일치)으로 확인."
       }
     ],
     "monthly": [
