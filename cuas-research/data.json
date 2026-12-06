@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_daily_run": "2026-12-05T22:15:49Z",
+    "last_daily_run": "2026-12-06T22:16:42Z",
     "last_weekly_run": "2026-12-06T22:11:32Z",
     "schema_version": 1
   },
@@ -2525,6 +2525,25 @@
           "https://en.h.ua/2026/12/05/russia-missile-drone-attack-ukraine"
         ],
         "note": "2026-12-04 저녁~12-05 아침(10:00 기준) 공격 기준(우크라이나 공군 발표, 잠정치). 러시아가 이스칸데르-M·S-400·지르콘 등 탄도미사일과 Kh-101 순항미사일 25기(볼로그다 상공 등에서 공중발사), 공격드론 123기(이 중 105기가 제트추진형으로 명시 보도, jet_propelled에 기록)로 복합 공격. 공군은 Kh-101 순항미사일 25기 전량과 드론 92기(이 중 제트추진형 73기)를 요격·제압했다고 발표(드론 요격률 약 0.75, Kh-101 전량 요격) — missiles 필드에는 발사량·요격량이 모두 명확한 Kh-101만 기록(탄도미사일은 발사 수량이 명시되지 않아 제외, attacks_total·intercepted에도 미포함). 키이우·카니우 등에 탄도미사일 피격, 하르키우·드니프로페트로우스크주 에너지시설, 키로보흐라드주 석유가스시설 피격 등 13개 주(지역)·36개 지점 피격 보고. 사망자 수는 매체별 상이(알자지라 2명, 키이우 시장은 11~17명 부상 보고 등) — 교차검증 미완료. 환경 네트워크 제약으로 WebFetch 직접 열람 불가, WebSearch 스니펫 교차검증(censor.net·en.lb.ua·en.h.ua 등 복수 매체 123/92, 25/25 Kh-101 수치 일치)으로 확인."
+      },
+      {
+        "date": "2026-12-06",
+        "attacks_total": 127,
+        "attacks_total_source": "https://www.pravda.com.ua/eng/news/2026/12/06/8066266/",
+        "intercepted_source": "https://www.pravda.com.ua/eng/news/2026/12/06/8066266/",
+        "by_type": {},
+        "composition": {},
+        "launch_areas": [],
+        "target_areas": ["Dnipropetrovska(Nikopol/Kryvyi Rih)"],
+        "intercepted": 117,
+        "intercept_rate": 0.921,
+        "sources": [
+          "https://www.pravda.com.ua/eng/news/2026/12/06/8066266/",
+          "https://www.ukrinform.net/rubric-ato/4192153-air-defense-intercepts-117-of-127-drones-launched-by-russia-against-ukraine.html",
+          "https://en.lb.ua/news/2026/12/06/53068_air_defences_destroy_117_127.html",
+          "https://unn.ua/en/news/russia-attacked-ukraine-with-127-drones-air-defense-destroyed-117-targets"
+        ],
+        "note": "2026-12-05 저녁~12-06 아침(07:30 기준) 공격 기준(우크라이나 공군 발표, 잠정치 — 보도 시점 공습 진행 중). 러시아가 샤헤드 계열 공격드론과 게르베라(Gerbera)·파로디야(Parodiya)형 기만체 등 총 127기로 공격, 이 중 117기를 요격·제압(요격률 약 0.92). 피격 6개 지점, 잔해낙하 5개 지점 보고. 일부 WebSearch 스니펫은 127기 중 54기가 제트추진형이며 요격된 117기 중 43기가 제트추진형이었다고 요약했으나 해당 수치의 1차 출처 URL을 특정·확인하지 못해 교차검증 실패로 판단, composition.jet_propelled에는 반영하지 않음(추후 재검증 필요). 드니프로페트로우스크주에서 30여 차례 피격으로 2명 부상, 니코폴·크리비이리흐 지역 기반시설 피해 보고(UNN/112.ua). 자포리자주 다수 사망·부상 보도(확인 어려운 매체 인용)는 1차 출처 신뢰도가 낮아 반영하지 않음. 발사지역은 이번 보도에서 구체적으로 특정되지 않아 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(pravda.com.ua/ukrinform.net/lb.ua/unn.ua 등 DNS 차단), WebSearch 스니펫 교차검증(Українська правда/Ukrinform/LB.ua/UNN/112.ua 다수 매체 127/117 수치 일치)으로 확인."
       }
     ],
     "monthly": [
