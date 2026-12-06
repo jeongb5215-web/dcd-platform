@@ -1,7 +1,7 @@
 {
   "meta": {
     "last_daily_run": "2026-12-05T22:15:49Z",
-    "last_weekly_run": "2026-11-29T22:11:14Z",
+    "last_weekly_run": "2026-12-06T22:11:32Z",
     "schema_version": 1
   },
   "geran_drones": {
@@ -3419,6 +3419,33 @@
         "source": "https://www.kmu.gov.ua/en/news/nimechchyna-stane-pershoiu-krainoiu-iakii-ukraina-nadast-dostup-do-delta",
         "source_name": "우크라이나 내각 공식발표(kmu.gov.ua) / 국방부(mod.gov.ua) / Interfax-Ukraine",
         "significance": "DELTA가 우크라이나 자체 운용 단계를 넘어 최초로 해외(NATO 회원국) 군에 공식 이전되는 선례로, 전투데이터 비공유 원칙 하에 서방 C4I 체계와의 상호운용성 확대 가능성을 보여줌"
+      },
+      {
+        "date": "2026-11-09",
+        "system": "C4I / NATO Counter-UAS Marketplace (공급업체·롯 선정)",
+        "event_type": "체계 구축",
+        "detail": "나토통신정보국(NCIA)이 2026-11-05 출범시킨 'Counter-UAS Marketplace'의 세부 공급업체·품목(lot) 구성이 공개됨. 약 100개 업체가 지원한 가운데 Alta Ares, Axon, Northrop Grumman, OSL UK, Quantum Systems 등 5개사의 16개 품목이 선정됐으며, 프랑스-우크라이나 합작 스타트업 Alta Ares가 지역방어·국경보호 분야 6개 품목(고정형·이동형·전개형 전 구성)을 단독 수주해 최다 수주 업체가 됐다. 나토는 선정 체계의 추가 시험을 위해 310만 유로를 배정했다.",
+        "source": "https://www.janes.com/defence-intelligence-insights/defence-news/air/ncia-selects-16-c-uav-technologies-for-its-marketplace",
+        "source_name": "Janes",
+        "significance": "나토의 대드론 조달이 개별 동맹국 입찰 없이 사전검증 카탈로그에서 바로 구매하는 방식으로 전환되는 첫 구체적 사례이며, 지역/국경 다층방어 구축에 민간-국가 합작 스타트업이 주요 공급자로 부상한 점이 주목된다."
+      },
+      {
+        "date": "2026-11-17",
+        "system": "영국군 대드론/전자전 장비(Project RAPSTONE, 에스토니아 배치)",
+        "event_type": "체계 구축",
+        "detail": "영국 국방부가 2026-11-17 2,500만 파운드 규모의 신규 장비 패키지를 발표, 나토 동부전선(에스토니아) 주둔 제4경여단에 일회성공격(OWA)·FPV 드론과 함께 신체착용형·차량탑재형 전자전(대드론용) 장비, 대드론용 샷건을 2027년 4월까지 보급하기로 했다. 해당 예산은 'Project RAPSTONE' 산하 5,000만 파운드 육군 전력강화 투자분의 일부다.",
+        "source": "https://www.gov.uk/government/news/army-buys-hundreds-more-drones-and-electronic-warfare-kit-in-25-million-boost-to-strengthen-britains-defences-on-natos-eastern-flank",
+        "source_name": "UK Ministry of Defence (GOV.UK)",
+        "significance": "나토 동부전선 배치 여단 단위에 대드론 탐지·전자전 장비를 표준 보급하는 구체적 사례로, 개별 병사·차량 단위의 상시 대드론 방호체계 구축이 진행되고 있음을 보여준다."
+      },
+      {
+        "date": "2026-11-23",
+        "system": "Fixed-site C-UAS (DroneShield / JIATF-401)",
+        "event_type": "실전 배치",
+        "detail": "미 국방부 합동통합기동부대(JIATF-401)를 지원하는 DroneShield의 고정시설형 다층 대드론체계가 초기작전능력(IOC)을 획득했다고 2026-11-23 발표됨. RF 센서·전자적 교란(ECM)에 Echodyne의 'EchoShield' 레이더를 결합해 군사시설·인력·주요자산에 대한 상시 탐지·대응 커버리지를 제공하도록 구성됐으며, DroneShield는 JIATF-401의 'C-UAS Marketplace'에도 참여 중이다.",
+        "source": "https://www.suasnews.com/2026/11/droneshield-achieves-initial-operational-capability-for-layered-counter-uas-solution-supporting-jiatf-401/",
+        "source_name": "sUAS News",
+        "significance": "고정식 다층 대드론체계가 설치를 넘어 실제 임무수행 단계(IOC)에 도달한 구체적 사례로, 미 본토방위 C2 체계(JIATF-401)와 상용 레이더·RF·ECM 통합이 실가동 단계에 진입했음을 보여준다."
       }
     ]
   },
@@ -3803,6 +3830,36 @@
         "summary": "기존 공개 UAV 데이터셋 대부분이 지상 고정 시점에서 촬영되고 영상 또는 RF 중 한 모달리티만 다루는 한계를 지적하며, 공대공(air-to-air) 시점에서 RGB·파노라마·열화상·RF 시간-주파수 영상·레이더 포인트클라우드를 시간 정렬한 10만 5,294개 샘플, 20만 9,539개 바운딩박스를 수동 라벨링·교차검증해 공개.",
         "link": "https://arxiv.org/abs/2611.21311",
         "significance": "지상 고정 시점·단일 모달리티 위주였던 기존 안티드론 비전 데이터셋의 한계를 넘어, 공대공 다중 모달(RGB/열화상/RF/레이더) 시간정렬 데이터를 최초로 제공 — 소형 드론 대 드론(요격드론 탑재 센서 등) 탐지·식별 연구에 직접 활용 가능"
+      },
+      {
+        "date": "2025-02",
+        "title": "Real-Time Sampling-based Online Planning for Drone Interception",
+        "authors": "Gilhyun Ryou, Lukas Lao Beyer, Sertac Karaman (MIT)",
+        "venue": "arXiv (cs.RO)",
+        "topic": "자율요격",
+        "summary": "비선형 궤적최적화 대신 신경망 추론으로 다수의 궤적 후보를 병렬 평가하는 샘플링 기반 실시간 계획기를 제안. 표적 드론의 불완전한 위치 예측과 충돌회피를 함께 고려하며, 시뮬레이션과 실제 비행 실험으로 고속 온라인 재계획과 예측불가 기동 대응력을 검증했다.",
+        "link": "https://arxiv.org/abs/2502.14231",
+        "significance": "비선형 최적화 기반 요격 궤적계획의 연산속도 한계를 신경망 기반 샘플링으로 우회해 실시간성을 확보했으며, 실제 비행 실험으로 검증된 드문 사례다."
+      },
+      {
+        "date": "2025-12",
+        "title": "Real-World Adversarial Attacks on RF-Based Drone Detectors",
+        "authors": "Omer Gazit, Yael Itzhakev, Yuval Elovici, Asaf Shabtai (Ben-Gurion University)",
+        "venue": "arXiv",
+        "topic": "RF/Radar",
+        "summary": "스펙트로그램 영상으로 변환해 탐지하는 RF 기반 드론탐지기를 겨냥해, 디지털 변환 없이 실제 I/Q 베이스밴드 파형 자체로 클래스별 범용 교란신호를 학습·전송하는 공중실험(over-the-air) 공격을 제시. 4종 드론 대상 실험에서 표적 드론 탐지율을 낮추면서도 정상 드론 탐지는 유지함을 확인했다.",
+        "link": "https://arxiv.org/abs/2512.20712",
+        "significance": "기존 RF 적대적 공격 연구가 대부분 디지털 스펙트로그램 픽셀 조작에 그쳤던 데 반해, 실제 전파로 공중에서 검증한 최초 사례로 RF 기반 C-UAS 탐지체계의 실전 취약성을 구체적으로 보여준다."
+      },
+      {
+        "date": "2026-07",
+        "title": "How Much Do RF Drone Benchmarks Overstate? A Controlled Study and Theory of Data Leakage in UAV Signal Identification",
+        "authors": "David Shulman",
+        "venue": "arXiv",
+        "topic": "RF/Radar",
+        "summary": "RF 기반 드론 신호식별 벤치마크들이 세션 단위 데이터 유출(동일 녹음 세션의 샘플이 학습·평가에 모두 섞여 들어가는 문제)로 실제 성능을 과대평가하고 있음을 통제된 실험과 이론적 분석으로 규명했다.",
+        "link": "https://arxiv.org/abs/2607.01025",
+        "significance": "음향탐지 분야(EchoHawk, 2026-07 기록)에서 지적된 세션 단위 데이터 누수 문제가 RF 기반 탐지 벤치마크에도 공통적으로 존재함을 보여, C-UAS 인지 분야 전반의 평가 신뢰성 문제를 제기한다."
       }
     ]
   }
