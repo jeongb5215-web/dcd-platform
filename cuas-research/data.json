@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_daily_run": "2026-12-06T22:16:42Z",
+    "last_daily_run": "2026-12-07T22:15:10Z",
     "last_weekly_run": "2026-12-06T22:11:32Z",
     "schema_version": 1
   },
@@ -2544,6 +2544,23 @@
           "https://unn.ua/en/news/russia-attacked-ukraine-with-127-drones-air-defense-destroyed-117-targets"
         ],
         "note": "2026-12-05 저녁~12-06 아침(07:30 기준) 공격 기준(우크라이나 공군 발표, 잠정치 — 보도 시점 공습 진행 중). 러시아가 샤헤드 계열 공격드론과 게르베라(Gerbera)·파로디야(Parodiya)형 기만체 등 총 127기로 공격, 이 중 117기를 요격·제압(요격률 약 0.92). 피격 6개 지점, 잔해낙하 5개 지점 보고. 일부 WebSearch 스니펫은 127기 중 54기가 제트추진형이며 요격된 117기 중 43기가 제트추진형이었다고 요약했으나 해당 수치의 1차 출처 URL을 특정·확인하지 못해 교차검증 실패로 판단, composition.jet_propelled에는 반영하지 않음(추후 재검증 필요). 드니프로페트로우스크주에서 30여 차례 피격으로 2명 부상, 니코폴·크리비이리흐 지역 기반시설 피해 보고(UNN/112.ua). 자포리자주 다수 사망·부상 보도(확인 어려운 매체 인용)는 1차 출처 신뢰도가 낮아 반영하지 않음. 발사지역은 이번 보도에서 구체적으로 특정되지 않아 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(pravda.com.ua/ukrinform.net/lb.ua/unn.ua 등 DNS 차단), WebSearch 스니펫 교차검증(Українська правда/Ukrinform/LB.ua/UNN/112.ua 다수 매체 127/117 수치 일치)으로 확인."
+      },
+      {
+        "date": "2026-12-07",
+        "attacks_total": 114,
+        "attacks_total_source": "https://www.ukrinform.net/rubric-ato/4192430-air-defenses-down-88-drones-used-by-russian-to-attack-ukraine-overnight.html",
+        "intercepted_source": "https://www.ukrinform.net/rubric-ato/4192430-air-defenses-down-88-drones-used-by-russian-to-attack-ukraine-overnight.html",
+        "by_type": {},
+        "composition": {},
+        "launch_areas": ["Oryol", "Primorsko-Akhtarsk", "Hvardiiske/Crimea(점령지)", "Donetsk(점령지)"],
+        "target_areas": [],
+        "intercepted": 88,
+        "intercept_rate": 0.772,
+        "sources": [
+          "https://www.ukrinform.net/rubric-ato/4192430-air-defenses-down-88-drones-used-by-russian-to-attack-ukraine-overnight.html",
+          "https://112.ua/en/rosia-zastosuvala-114-bezpilotnikiv-dla-udariv-po-ukraini-6-7-grudna-ppo-zbila-88-droniv-203129"
+        ],
+        "note": "2026-12-06 저녁(18:00경)~12-07 아침(08:00 기준) 공격 기준(우크라이나 공군 발표, 잠정치). 러시아가 샤헤드 계열 공격드론과 게르베라(Gerbera)·S8000 반데롤(Banderol)/단-T(Dan-T)·파로디야(Parodiya)형 기만체 등 총 114기로 공격(발사지역: 러시아 오룔·프리모르스코아흐타르스크, 피점령 크림반도 흐바르디이스케, 피점령 도네츠크주), 이 중 88기를 요격·제압(요격률 약 0.77). 피격 19개 지점, 잔해낙하 6개 지점 보고. 일부 매체(UNN)는 제트추진형 드론의 약 80%가 요격됐다고 보도했으나 제트추진형의 발사·요격 절대수치가 매체 간 혼선되어(검색 스니펫에서 36기·56기 등 서로 다른 수치 혼재) 1차 출처를 특정하지 못해 composition.jet_propelled는 비움. target_areas는 확인된 출처에 구체적 지역명이 명시되지 않아 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(ukrinform.net/112.ua 등 DNS 차단), WebSearch 스니펫 교차검증(Ukrinform·112.ua·UNN·ua.news 등 복수 매체 114/88 수치 및 발사지역 일치)으로 확인."
       }
     ],
     "monthly": [
