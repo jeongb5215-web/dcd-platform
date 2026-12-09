@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_daily_run": "2026-12-07T22:15:10Z",
+    "last_daily_run": "2026-12-09T22:16:15Z",
     "last_weekly_run": "2026-12-06T22:11:32Z",
     "schema_version": 1
   },
@@ -2561,6 +2561,27 @@
           "https://112.ua/en/rosia-zastosuvala-114-bezpilotnikiv-dla-udariv-po-ukraini-6-7-grudna-ppo-zbila-88-droniv-203129"
         ],
         "note": "2026-12-06 저녁(18:00경)~12-07 아침(08:00 기준) 공격 기준(우크라이나 공군 발표, 잠정치). 러시아가 샤헤드 계열 공격드론과 게르베라(Gerbera)·S8000 반데롤(Banderol)/단-T(Dan-T)·파로디야(Parodiya)형 기만체 등 총 114기로 공격(발사지역: 러시아 오룔·프리모르스코아흐타르스크, 피점령 크림반도 흐바르디이스케, 피점령 도네츠크주), 이 중 88기를 요격·제압(요격률 약 0.77). 피격 19개 지점, 잔해낙하 6개 지점 보고. 일부 매체(UNN)는 제트추진형 드론의 약 80%가 요격됐다고 보도했으나 제트추진형의 발사·요격 절대수치가 매체 간 혼선되어(검색 스니펫에서 36기·56기 등 서로 다른 수치 혼재) 1차 출처를 특정하지 못해 composition.jet_propelled는 비움. target_areas는 확인된 출처에 구체적 지역명이 명시되지 않아 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(ukrinform.net/112.ua 등 DNS 차단), WebSearch 스니펫 교차검증(Ukrinform·112.ua·UNN·ua.news 등 복수 매체 114/88 수치 및 발사지역 일치)으로 확인."
+      },
+      {
+        "date": "2026-12-08",
+        "attacks_total": 129,
+        "attacks_total_source": "https://en.lb.ua/news/2026/12/08/53404_russia_attacks_ukraine_overnight.html",
+        "intercepted_source": "https://en.lb.ua/news/2026/12/08/53404_russia_attacks_ukraine_overnight.html",
+        "by_type": {},
+        "composition": {
+          "jet_propelled": { "count": 76, "source": "https://glavnoe.in.ua/en/news-en/russia-launched-76-jet-powered-shahed-drones-at-ukraine-how-many-were-intercepted-by-air-defenses" }
+        },
+        "launch_areas": ["Oryol", "Primorsko-Akhtarsk", "Hvardiiske/Crimea(점령지)", "Donetsk(점령지)"],
+        "target_areas": [],
+        "intercepted": 96,
+        "intercept_rate": 0.744,
+        "sources": [
+          "https://www.yahoo.com/news/world/articles/ukraines-air-defences-down-96-060700212.html",
+          "https://en.lb.ua/news/2026/12/08/53404_russia_attacks_ukraine_overnight.html",
+          "https://112.ua/en/rf-atakuvala-ukrainu-129-udarnimi-bpla-8-grudna-sili-oboroni-zbili-96-bezpilotnikiv-203369",
+          "https://unn.ua/en/news/russia-attacked-ukraine-with-129-drones-how-many-were-destroyed-by-air-defenses"
+        ],
+        "note": "2026-12-07 저녁~12-08 아침(08:00 기준) 공격 기준(우크라이나 공군 발표, 잠정치 — 보도 시점 약 5기가 아직 영공에 남아있던 것으로 보도됨). 러시아가 샤헤드 계열 공격드론과 게르베라(Gerbera)·파로디야(Parodiya)형 기만체 등 총 129기로 공격(발사지역: 러시아 오룔·프리모르스코아흐타르스크, 피점령 크림반도 흐바르디이스케, 피점령 도네츠크주), 이 중 96기를 요격·제압(요격률 약 0.74). 129기 중 76기가 제트추진형 샤헤드였다고 복수 매체(glavnoe.in.ua 등)가 보도해 composition.jet_propelled에 기록(요격된 76기 중 제트추진형 세부 요격수는 1차 출처 미확인으로 생략). 피격 15개 지점, 잔해낙하 8개 지점 보고. 미콜라이우주에서 1명 부상, 폴타바주 주택 피격(피해규모 확인 중) 등이 보도됐으나 공식 target_areas로 특정된 지역명이 출처에 명시되지 않아 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(lb.ua/112.ua/unn.ua/glavnoe.in.ua 등 DNS 차단), WebSearch 스니펫 교차검증(Yahoo/LB.ua/112.ua/UNN 다수 매체 129/96 수치 및 발사지역 일치)으로 확인."
       }
     ],
     "monthly": [
@@ -3482,6 +3503,15 @@
         "source": "https://www.suasnews.com/2026/11/droneshield-achieves-initial-operational-capability-for-layered-counter-uas-solution-supporting-jiatf-401/",
         "source_name": "sUAS News",
         "significance": "고정식 다층 대드론체계가 설치를 넘어 실제 임무수행 단계(IOC)에 도달한 구체적 사례로, 미 본토방위 C2 체계(JIATF-401)와 상용 레이더·RF·ECM 통합이 실가동 단계에 진입했음을 보여준다."
+      },
+      {
+        "date": "2026-12-06",
+        "system": "제트추진 계열 요격률 추세 / F-16",
+        "event_type": "기술 개선",
+        "detail": "우크라이나군 총사령관 미하일로 드라파티가 2026-12-06 기자회견에서 제트추진 샤헤드/게란형 드론에 대한 현재 요격률이 '최소 80%'에 달한다고 발표. 기존 피스톤 계열 샤헤드는 기상 양호 시 95~100% 요격이 가능해 '더 이상 문제가 되지 않는다'고 언급. 제트추진 드론 격추의 약 40%를 F-16 전투기가 담당하고 있다고 처음으로 구체적 비율을 공개했으며, F-16·MiG용 공대공미사일 수급에 어려움이 있다고 밝힘.",
+        "source": "https://kyivindependent.com/ukraine-now-shooting-down-80-of-russias-jet-powered-drones-drapatyi-says/",
+        "source_name": "Kyiv Independent (The Defense Post 등 교차보도)",
+        "significance": "기존 로그(2026-09-29/10-02/10-04: 제트추진 계열 요격률 40%→60%→최대 85%)의 연속선상에서 요격률이 80%대에서 유지되고 있음을 재확인했고, 처음으로 F-16이 그중 약 40%를 담당한다는 플랫폼별 기여도가 구체적 수치로 공개되어 유인전투기 의존도를 드러낸 사례."
       }
     ]
   },
