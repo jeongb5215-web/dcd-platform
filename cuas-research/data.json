@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_daily_run": "2026-12-09T22:16:15Z",
+    "last_daily_run": "2026-12-10T22:11:56Z",
     "last_weekly_run": "2026-12-06T22:11:32Z",
     "schema_version": 1
   },
@@ -2582,6 +2582,27 @@
           "https://unn.ua/en/news/russia-attacked-ukraine-with-129-drones-how-many-were-destroyed-by-air-defenses"
         ],
         "note": "2026-12-07 저녁~12-08 아침(08:00 기준) 공격 기준(우크라이나 공군 발표, 잠정치 — 보도 시점 약 5기가 아직 영공에 남아있던 것으로 보도됨). 러시아가 샤헤드 계열 공격드론과 게르베라(Gerbera)·파로디야(Parodiya)형 기만체 등 총 129기로 공격(발사지역: 러시아 오룔·프리모르스코아흐타르스크, 피점령 크림반도 흐바르디이스케, 피점령 도네츠크주), 이 중 96기를 요격·제압(요격률 약 0.74). 129기 중 76기가 제트추진형 샤헤드였다고 복수 매체(glavnoe.in.ua 등)가 보도해 composition.jet_propelled에 기록(요격된 76기 중 제트추진형 세부 요격수는 1차 출처 미확인으로 생략). 피격 15개 지점, 잔해낙하 8개 지점 보고. 미콜라이우주에서 1명 부상, 폴타바주 주택 피격(피해규모 확인 중) 등이 보도됐으나 공식 target_areas로 특정된 지역명이 출처에 명시되지 않아 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(lb.ua/112.ua/unn.ua/glavnoe.in.ua 등 DNS 차단), WebSearch 스니펫 교차검증(Yahoo/LB.ua/112.ua/UNN 다수 매체 129/96 수치 및 발사지역 일치)으로 확인."
+      },
+      {
+        "date": "2026-12-09",
+        "attacks_total": 76,
+        "attacks_total_source": "https://www.kyivpost.com/post/92441",
+        "intercepted_source": "https://www.pravda.com.ua/eng/news/2026/12/09/8066812/",
+        "by_type": {},
+        "composition": {
+          "jet_propelled": { "count": 76, "source": "https://www.kyivpost.com/post/92441" }
+        },
+        "launch_areas": [],
+        "target_areas": ["Kyiv Oblast(Brovary)", "Zaporizhzhia", "Chernivtsi"],
+        "intercepted": 50,
+        "intercept_rate": 0.658,
+        "sources": [
+          "https://www.kyivpost.com/post/92441",
+          "https://www.pravda.com.ua/eng/news/2026/12/09/8066812/",
+          "https://unn.ua/en/news/russia-attacked-ukraine-with-ballistic-missiles-and-zircon-missiles-50-of-76-drones-were-neutralized",
+          "https://en.h.ua/index.php/2026/12/09/russia-strikes-ukraine-missiles-76-shahed-drones"
+        ],
+        "note": "2026-12-08 저녁(18:00경)~12-09 아침(07:30 기준) 공격 기준(우크라이나 공군 발표, 잠정치 — 보도 시점 일부 드론이 아직 영공에 남아있던 것으로 보도됨). 러시아가 이스칸데르-M·S-400 탄도미사일과 지르콘(Zircon) 미사일, 샤헤드 계열 공격드론 76기(복수 매체가 '76기 전량 제트추진형'으로 명시 보도, jet_propelled에 기록)로 공격. 이 중 드론 50기를 요격·제압(요격률 약 0.66) — 탄도미사일·지르콘 미사일은 발사량이 공군 발표에 명시되지 않아(매체들도 '공군이 미사일 수량을 밝히지 않았다'고 보도) composition.missiles 및 attacks_total에서 제외. 피격 24개 지점, 잔해낙하 4개 지점 보고. 키이우주 브로바리(경미 피해, 인명피해 없음), 자포리자주, 체르니우치주 등에 피해 보고되었으며 전국적으로 지난 24시간 기준 최소 4명 사망·41명 부상 보도(일부 매체는 10명 이상 부상). 발사지역(브랸스크·로스토프 추정 보도 있었으나 1차 출처 특정 실패로 launch_areas는 비움). 환경 네트워크 제약으로 WebFetch 직접 열람 불가, WebSearch 스니펫 교차검증(Kyiv Post·Ukrainska Pravda·UNN·h.ua 등 복수 매체 76/50 수치 및 '전량 제트추진형' 보도 일치)으로 확인."
       }
     ],
     "monthly": [
