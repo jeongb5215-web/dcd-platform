@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_daily_run": "2026-12-10T22:11:56Z",
+    "last_daily_run": "2026-12-11T22:14:17Z",
     "last_weekly_run": "2026-12-06T22:11:32Z",
     "schema_version": 1
   },
@@ -2603,6 +2603,25 @@
           "https://en.h.ua/index.php/2026/12/09/russia-strikes-ukraine-missiles-76-shahed-drones"
         ],
         "note": "2026-12-08 저녁(18:00경)~12-09 아침(07:30 기준) 공격 기준(우크라이나 공군 발표, 잠정치 — 보도 시점 일부 드론이 아직 영공에 남아있던 것으로 보도됨). 러시아가 이스칸데르-M·S-400 탄도미사일과 지르콘(Zircon) 미사일, 샤헤드 계열 공격드론 76기(복수 매체가 '76기 전량 제트추진형'으로 명시 보도, jet_propelled에 기록)로 공격. 이 중 드론 50기를 요격·제압(요격률 약 0.66) — 탄도미사일·지르콘 미사일은 발사량이 공군 발표에 명시되지 않아(매체들도 '공군이 미사일 수량을 밝히지 않았다'고 보도) composition.missiles 및 attacks_total에서 제외. 피격 24개 지점, 잔해낙하 4개 지점 보고. 키이우주 브로바리(경미 피해, 인명피해 없음), 자포리자주, 체르니우치주 등에 피해 보고되었으며 전국적으로 지난 24시간 기준 최소 4명 사망·41명 부상 보도(일부 매체는 10명 이상 부상). 발사지역(브랸스크·로스토프 추정 보도 있었으나 1차 출처 특정 실패로 launch_areas는 비움). 환경 네트워크 제약으로 WebFetch 직접 열람 불가, WebSearch 스니펫 교차검증(Kyiv Post·Ukrainska Pravda·UNN·h.ua 등 복수 매체 76/50 수치 및 '전량 제트추진형' 보도 일치)으로 확인."
+      },
+      {
+        "date": "2026-12-10",
+        "attacks_total": 105,
+        "attacks_total_source": "https://www.ukrinform.net/rubric-ato/4193627-air-defenses-downs-81-of-105-russian-drones-launched-at-ukraine-overnight.html",
+        "intercepted_source": "https://www.ukrinform.net/rubric-ato/4193627-air-defenses-downs-81-of-105-russian-drones-launched-at-ukraine-overnight.html",
+        "by_type": {},
+        "composition": {
+          "jet_propelled": { "count": 87, "source": "https://www.ukrinform.net/rubric-ato/4193627-air-defenses-downs-81-of-105-russian-drones-launched-at-ukraine-overnight.html" }
+        },
+        "launch_areas": ["Oryol", "Millerovo", "Donetsk(점령지)", "Hvardiiske/Crimea(점령지)"],
+        "target_areas": [],
+        "intercepted": 81,
+        "intercept_rate": 0.771,
+        "sources": [
+          "https://www.ukrinform.net/rubric-ato/4193627-air-defenses-downs-81-of-105-russian-drones-launched-at-ukraine-overnight.html",
+          "https://en.h.ua/2026/12/10/russia-launches-large-overnight-drone-attack-on-ukraine"
+        ],
+        "note": "2026-12-09 저녁~12-10 아침(08:00 기준) 공격 기준(우크라이나 공군 발표). 러시아가 샤헤드 계열 공격드론(이 중 87기가 제트추진형으로 명시 보도)과 게르베라(Gerbera)·파로디야(Parodiya)형 기만체 등 총 105기로 공격(발사지역: 러시아 오룔·밀레로보, 피점령 도네츠크주, 피점령 크림반도 흐바르디이스케), 이 중 81기를 요격·제압(요격률 약 0.77). 피격 14개 지점, 잔해낙하 7개 지점 보고. target_areas는 확인된 출처에 구체적 지역명이 명시되지 않아 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(ukrinform.net/h.ua 등 DNS 차단), WebSearch 스니펫 교차검증(Ukrinform·h.ua·Yahoo 재배포 등 복수 매체 105/81 수치 및 발사지역·87기 제트추진형 수치 일치)으로 확인."
       }
     ],
     "monthly": [
