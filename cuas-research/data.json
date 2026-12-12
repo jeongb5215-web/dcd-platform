@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_daily_run": "2026-12-11T22:14:17Z",
+    "last_daily_run": "2026-12-12T22:12:05Z",
     "last_weekly_run": "2026-12-06T22:11:32Z",
     "schema_version": 1
   },
@@ -2622,6 +2622,25 @@
           "https://en.h.ua/2026/12/10/russia-launches-large-overnight-drone-attack-on-ukraine"
         ],
         "note": "2026-12-09 저녁~12-10 아침(08:00 기준) 공격 기준(우크라이나 공군 발표). 러시아가 샤헤드 계열 공격드론(이 중 87기가 제트추진형으로 명시 보도)과 게르베라(Gerbera)·파로디야(Parodiya)형 기만체 등 총 105기로 공격(발사지역: 러시아 오룔·밀레로보, 피점령 도네츠크주, 피점령 크림반도 흐바르디이스케), 이 중 81기를 요격·제압(요격률 약 0.77). 피격 14개 지점, 잔해낙하 7개 지점 보고. target_areas는 확인된 출처에 구체적 지역명이 명시되지 않아 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(ukrinform.net/h.ua 등 DNS 차단), WebSearch 스니펫 교차검증(Ukrinform·h.ua·Yahoo 재배포 등 복수 매체 105/81 수치 및 발사지역·87기 제트추진형 수치 일치)으로 확인."
+      },
+      {
+        "date": "2026-12-11",
+        "attacks_total": 158,
+        "attacks_total_source": "https://apostrophe.ua/society/ataka-11-hrudnja-rosija-vipustila-33-raketi-kh-101-i-158-droniv-jak-vidpratsjuvala-ppo.html",
+        "intercepted_source": "https://apostrophe.ua/society/ataka-11-hrudnja-rosija-vipustila-33-raketi-kh-101-i-158-droniv-jak-vidpratsjuvala-ppo.html",
+        "by_type": {},
+        "composition": {
+          "jet_propelled": { "count": 107, "source": "https://lb.ua/society/2026/12/11/787635_vnochi_rf_zavdala_kombinovanogo.html" }
+        },
+        "launch_areas": [],
+        "target_areas": [],
+        "intercepted": 130,
+        "intercept_rate": 0.823,
+        "sources": [
+          "https://apostrophe.ua/society/ataka-11-hrudnja-rosija-vipustila-33-raketi-kh-101-i-158-droniv-jak-vidpratsjuvala-ppo.html",
+          "https://lb.ua/society/2026/12/11/787635_vnochi_rf_zavdala_kombinovanogo.html"
+        ],
+        "note": "2026-12-10 저녁~12-11 정오(12:00 기준) 공격 기준(우크라이나 공군 발표, 잠정치 — 보도 시점 공격이 진행 중이었다고 보도됨). 러시아가 크루즈·탄도·대함미사일(Kh-101/Kh-22·32/이스칸데르-M/S-400 등)과 공격드론 158기(이 중 107기가 제트추진형으로 명시 보도)로 공격. 드론 중 130기를 요격·제압(요격률 약 0.82 — 매체 보도로는 이 중 81기가 제트추진형이었다고 하나 1차 출처 특정 실패로 intercepted 세부수치는 생략, jet_propelled.count는 발사량 107만 기록). 공군은 드론+미사일 합계 164개 표적을 요격·제압했다고 발표했으나, 미사일 수치(보도마다 'Kh-101 29~33기+이스칸데르-M/S-400 3기+Kh-22/32 2기=34기'로 엇갈려 발사량·요격량 구분이 매체 간 불일치) 때문에 missiles 필드는 비움(attacks_total·intercepted는 기존 관례대로 드론만 집계). 피격 23개 지점, 잔해낙하 11개 지점 보고. 발사지역·피격지역의 구체 지명이 확인된 출처에 명시되지 않아 launch_areas/target_areas는 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(apostrophe.ua/lb.ua 등 DNS 차단), WebSearch 스니펫 교차검증(LB.ua·Apostrophe·ATN·NP.pl.ua·Antikor·Sobitie 등 복수 우크라이나 매체가 158/130, 107기 제트추진형 수치 일치 보도)으로 확인."
       }
     ],
     "monthly": [
@@ -3552,6 +3571,15 @@
         "source": "https://kyivindependent.com/ukraine-now-shooting-down-80-of-russias-jet-powered-drones-drapatyi-says/",
         "source_name": "Kyiv Independent (The Defense Post 등 교차보도)",
         "significance": "기존 로그(2026-09-29/10-02/10-04: 제트추진 계열 요격률 40%→60%→최대 85%)의 연속선상에서 요격률이 80%대에서 유지되고 있음을 재확인했고, 처음으로 F-16이 그중 약 40%를 담당한다는 플랫폼별 기여도가 구체적 수치로 공개되어 유인전투기 의존도를 드러낸 사례."
+      },
+      {
+        "date": "2026-12-10",
+        "system": "델타체계(DELTA) / Brave1",
+        "event_type": "체계 구축",
+        "detail": "우크라이나 국방부가 2026-12-10 발표(armyinform.com.ua·mod.gov.ua 등 재인용)에서 2026년 연초 이후 방위군이 격파한 러시아 드론이 50만(500,000)기를 넘었다고 밝힘. 이 중 샤헤드(Shahed) 계열 공격드론이 42,600기 이상 포함됐다고 보도됨. 모든 확인된 격파 사례는 DELTA 전장지휘통제체계에 영상으로 기록되고 Brave1 국방혁신클러스터의 검증을 거친다고 설명. 기존 2026-07-31 로그(26만기)·이후 보도된 35만기(09월)·40.8만기(10월) 마일스톤의 후속 수치.",
+        "source": "https://armyinform.com.ua/en/2026/12/10/half-a-million-russian-drones-never-reached-their-targets-ukraines-defence-forces-results-for-2026/",
+        "source_name": "ArmyInform / 우크라이나 국방부(mod.gov.ua) (The Defense Post 등 교차보도, 2026-12-10)",
+        "significance": "연간 러시아 드론 소모전에서 우크라이나의 누적 격파량이 50만기를 돌파하는 새로운 통계적 분기점에 도달했음을 보여주며, DELTA·Brave1을 통한 전과 검증 체계가 연중 지속적으로 확대 운용되고 있음을 재확인함. 기종별(고정익/멀티로터 등) 세부 분류 수치는 출처 간 일치하지 않아 이번 항목에는 포함하지 않음(검증 필요)."
       }
     ]
   },
