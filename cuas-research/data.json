@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_daily_run": "2026-12-12T22:12:05Z",
+    "last_daily_run": "2026-12-13T22:11:50Z",
     "last_weekly_run": "2026-12-06T22:11:32Z",
     "schema_version": 1
   },
@@ -2641,6 +2641,40 @@
           "https://lb.ua/society/2026/12/11/787635_vnochi_rf_zavdala_kombinovanogo.html"
         ],
         "note": "2026-12-10 저녁~12-11 정오(12:00 기준) 공격 기준(우크라이나 공군 발표, 잠정치 — 보도 시점 공격이 진행 중이었다고 보도됨). 러시아가 크루즈·탄도·대함미사일(Kh-101/Kh-22·32/이스칸데르-M/S-400 등)과 공격드론 158기(이 중 107기가 제트추진형으로 명시 보도)로 공격. 드론 중 130기를 요격·제압(요격률 약 0.82 — 매체 보도로는 이 중 81기가 제트추진형이었다고 하나 1차 출처 특정 실패로 intercepted 세부수치는 생략, jet_propelled.count는 발사량 107만 기록). 공군은 드론+미사일 합계 164개 표적을 요격·제압했다고 발표했으나, 미사일 수치(보도마다 'Kh-101 29~33기+이스칸데르-M/S-400 3기+Kh-22/32 2기=34기'로 엇갈려 발사량·요격량 구분이 매체 간 불일치) 때문에 missiles 필드는 비움(attacks_total·intercepted는 기존 관례대로 드론만 집계). 피격 23개 지점, 잔해낙하 11개 지점 보고. 발사지역·피격지역의 구체 지명이 확인된 출처에 명시되지 않아 launch_areas/target_areas는 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(apostrophe.ua/lb.ua 등 DNS 차단), WebSearch 스니펫 교차검증(LB.ua·Apostrophe·ATN·NP.pl.ua·Antikor·Sobitie 등 복수 우크라이나 매체가 158/130, 107기 제트추진형 수치 일치 보도)으로 확인."
+      },
+      {
+        "date": "2026-12-12",
+        "attacks_total": 151,
+        "attacks_total_source": "https://www.ukrinform.net/rubric-ato/4194477-air-defences-shoot-down-134-russian-drones-targeting-ukraine-since-evening.html",
+        "intercepted_source": "https://www.ukrinform.net/rubric-ato/4194477-air-defences-shoot-down-134-russian-drones-targeting-ukraine-since-evening.html",
+        "by_type": {},
+        "composition": {},
+        "launch_areas": [],
+        "target_areas": ["Poltava", "Dnipro"],
+        "intercepted": 134,
+        "intercept_rate": 0.887,
+        "sources": [
+          "https://www.ukrinform.net/rubric-ato/4194477-air-defences-shoot-down-134-russian-drones-targeting-ukraine-since-evening.html",
+          "https://www.pravda.com.ua/eng/news/2026/12/12/8067404/"
+        ],
+        "note": "2026-12-11 저녁(18:00)~12-12 아침(07:30 기준) 공격 기준(우크라이나 공군 발표). 러시아가 공격드론 151기로 공격, 134기를 요격·제압(요격률 약 0.89). 폴타바주 화재, 드니프로주 부상 등 피해가 112.ua(en.h.ua·qncnews.com 등 교차보도, 2026-12-12)에 보도됨 — target_areas는 이 피해 보도 기준으로만 기록(공군 발표의 공식 피격지역 명시는 확인 못함). 제트추진형(기종) 세부 수치는 매체별로 86기(발사량으로 추정)·78기(요격량 중 일부로 추정) 등 숫자가 혼재해 보도되어 1차 출처로 명확히 특정하지 못해 composition.jet_propelled는 비움(검증 필요). 발사지역도 확인된 1차 출처에 명시되지 않아 launch_areas는 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가, WebSearch 스니펫 교차검증(Ukrinform·Ukrainska Pravda·en.h.ua·112.ua·qncnews.com 등 복수 매체 151/134 수치 일치)으로 확인."
+      },
+      {
+        "date": "2026-12-13",
+        "attacks_total": 105,
+        "attacks_total_source": "https://www.ukrinform.net/rubric-ato/4194676-air-defenses-down-80-drones-as-russia-attacks-ukraine-overnight.html",
+        "intercepted_source": "https://www.ukrinform.net/rubric-ato/4194676-air-defenses-down-80-drones-as-russia-attacks-ukraine-overnight.html",
+        "by_type": {},
+        "composition": {},
+        "launch_areas": ["Oryol", "Millerovo", "Shatalovo", "Hvardiiske/Crimea(점령지)"],
+        "target_areas": [],
+        "intercepted": 80,
+        "intercept_rate": 0.762,
+        "sources": [
+          "https://www.ukrinform.net/rubric-ato/4194676-air-defenses-down-80-drones-as-russia-attacks-ukraine-overnight.html",
+          "https://www.pravda.com.ua/eng/news/2026/12/13/8067512/"
+        ],
+        "note": "2026-12-12 저녁(18:00)~12-13 아침(07:30 기준) 공격 기준(우크라이나 공군 발표, 잠정치 — 보도 시점 약 5기가 아직 영공에 남아있던 것으로 보도됨). 러시아가 공격드론 105기(오룔·밀레로보·샤탈로보·피점령 크림반도 흐바르디이스케에서 발사)로 공격, 80기를 요격·제압(요격률 약 0.76). 피격 18개 지점, 잔해낙하 9개 지점 보고. 제트추진형(샤헤드) 세부 수치는 매체별로 75~87기 등 상충되는 수치가 보도되어 1차 출처로 특정하지 못해 composition.jet_propelled는 비움(검증 필요). 피격지역 구체 지명은 확인된 출처에 명시되지 않아 target_areas는 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가, WebSearch 스니펫 교차검증(Ukrinform·Ukrainska Pravda·en.h.ua 등 복수 매체 105/80 수치 및 발사지역 일치)으로 확인."
       }
     ],
     "monthly": [
