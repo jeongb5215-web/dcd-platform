@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_daily_run": "2026-12-13T22:11:50Z",
+    "last_daily_run": "2026-12-14T22:15:10Z",
     "last_weekly_run": "2026-12-06T22:11:32Z",
     "schema_version": 1
   },
@@ -2675,6 +2675,23 @@
           "https://www.pravda.com.ua/eng/news/2026/12/13/8067512/"
         ],
         "note": "2026-12-12 저녁(18:00)~12-13 아침(07:30 기준) 공격 기준(우크라이나 공군 발표, 잠정치 — 보도 시점 약 5기가 아직 영공에 남아있던 것으로 보도됨). 러시아가 공격드론 105기(오룔·밀레로보·샤탈로보·피점령 크림반도 흐바르디이스케에서 발사)로 공격, 80기를 요격·제압(요격률 약 0.76). 피격 18개 지점, 잔해낙하 9개 지점 보고. 제트추진형(샤헤드) 세부 수치는 매체별로 75~87기 등 상충되는 수치가 보도되어 1차 출처로 특정하지 못해 composition.jet_propelled는 비움(검증 필요). 피격지역 구체 지명은 확인된 출처에 명시되지 않아 target_areas는 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가, WebSearch 스니펫 교차검증(Ukrinform·Ukrainska Pravda·en.h.ua 등 복수 매체 105/80 수치 및 발사지역 일치)으로 확인."
+      },
+      {
+        "date": "2026-12-14",
+        "attacks_total": 123,
+        "attacks_total_source": "https://newsukraine.rbc.ua/news/russia-launches-123-drones-at-ukraine-how-1797234779.html",
+        "intercepted_source": "https://newsukraine.rbc.ua/news/russia-launches-123-drones-at-ukraine-how-1797234779.html",
+        "by_type": {},
+        "composition": {},
+        "launch_areas": [],
+        "target_areas": ["Dnipro(Dnipropetrovsk)", "Zaporizhzhia"],
+        "intercepted": 93,
+        "intercept_rate": 0.756,
+        "sources": [
+          "https://newsukraine.rbc.ua/news/russia-launches-123-drones-at-ukraine-how-1797234779.html",
+          "https://www.kyivpost.com/post/92885"
+        ],
+        "note": "2026-12-13 저녁~12-14 아침(08:30 기준) 공격 기준(우크라이나 공군 발표). 러시아가 공격드론 123기로 공격, 93기를 요격·제압(요격률 약 0.76). 드니프로페트로우스크주에서 교외 전동열차가 피격돼 대피하지 못한 여성 1명 사망(일부 매체는 드니프로시 사업장 피격까지 포함해 사상자 수를 추가로 보도), 자포리자주 병원 피격으로 환자 다수가 타 병원으로 대피. 제트추진형(샤헤드) 세부 수치·발사지역은 확인된 1차 출처에 명시되지 않아 composition.jet_propelled·launch_areas는 비움(검증 필요). 환경 네트워크 제약으로 WebFetch 직접 열람 불가, WebSearch 스니펫 교차검증(RBC-Ukraine 기사 URL 타임스탬프가 2026-12-14 07:52 UTC로 확인됨, Euronews·en.h.ua 기사 URL도 모두 2026/12/14 날짜 경로 포함, Kyiv Post 교차보도로 123/93 수치 일치 확인)으로 확인."
       }
     ],
     "monthly": [
