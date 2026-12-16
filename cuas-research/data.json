@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_daily_run": "2026-12-15T22:14:55Z",
+    "last_daily_run": "2026-12-16T22:11:20Z",
     "last_weekly_run": "2026-12-06T22:11:32Z",
     "schema_version": 1
   },
@@ -478,6 +478,18 @@
         "confidence": "낮음",
         "status": "검증 필요",
         "note": "2026-11-18 로그(Censor.NET, Venislavskyi 의원 발언 인용 — 속도와 모호한 탄두 묘사만 확인됐던 상태)와 같은 날짜의 ISW 평가가 우크라이나 OSINT 소식통을 인용해 탄두 중량(300kg/600kg 두 변종), 탄도형 비행궤적, 생산·배치 일정(2028년 중반 양산 개시, 2027년 6월 최초 배치 가능성)이라는 훨씬 구체적인 수치를 제시 — 기존 로그와 동일 발언을 보도한 것인지 별도 소식통인지는 불분명하나, 제시된 세부 정보 수준이 기존 로그를 크게 넘어서 추가 기록함. ISW 자체도 단일 OSINT 소식통 기반으로 독립 검증 전이라고 명시하며, 러시아 측 공식 확인이나 잔해 노획 등 1차 검증은 아직 없음 — baseline 미반영. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(criticalthreats.org DNS 차단), WebSearch 스니펫 교차검증(United24 Media 등 재인용 매체 포함)으로 확인."
+      },
+      {
+        "date": "2026-12-11",
+        "variant": "Geran-4/Geran-5",
+        "field": "production_capacity_forecast",
+        "old_value": null,
+        "new_value": "우크라이나 국방정보국(HUR) 부국장 Vadym Skibitskyi가 2026-12-11 브리핑에서 러시아가 2027년까지 제트추진형(Geran-4/5 계열) 공격드론의 일일 발사량을 최소 200기로 늘릴 계획이라고 밝힘 — 이는 2026-12-10~11 야간 공격에서 발사된 제트추진형 드론 약 107기(우크라이나 공군 발표)의 약 2배 수준. HUR은 Geran-4/5의 양산(serial production)이 이미 시작됐으며, 2027년 초까지 러시아의 전체 공격드론(제트추진+피스톤 포함) 생산·운용 능력이 일일 최대 약 500기 수준에 이를 수 있다고 평가.",
+        "new_source": "https://kyivindependent.com/russia-plans-to-launch-at-least-200-jet-powered-drones-daily-against-ukraine-in-2027-intelligence-official-says/",
+        "new_source_name": "Kyiv Independent (HUR 부국장 Vadym Skibitskyi 발언 인용, 2026-12-11; Militarnyi EN/UA·Gordon·Slovoidilo 등 교차보도)",
+        "confidence": "중간",
+        "status": "검증 필요",
+        "note": "기존 로그(2026-08 HUR 월 Geran-4/5 약 3,000기 생산 보도)의 연속선상에서, 러시아가 2027년 목표로 제시한 제트추진형 일일 발사량(최소 200기)과 전체 생산능력 전망치(최대 500기/일)가 처음 공식 발언으로 제시됨. 우크라이나 공군 대변인 추정(약 100~110기/일)과 비교하면 약 2배 수준의 증강 계획 — 아직 계획·전망 단계이며 실제 달성 여부는 미확인. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(kyivindependent.com·militarnyi.com DNS 차단), WebSearch 스니펫 교차검증(Kyiv Independent·Militarnyi EN/UA·Gordonua·Slovoidilo·ua.news 등 복수 매체가 200기/2027년, Geran-4/5 양산 개시 수치 일치 보도)으로 확인."
       }
     ]
   },
