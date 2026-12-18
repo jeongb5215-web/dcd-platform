@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_daily_run": "2026-12-17T22:11:18Z",
+    "last_daily_run": "2026-12-18T22:10:53Z",
     "last_weekly_run": "2026-12-06T22:11:32Z",
     "schema_version": 1
   },
@@ -2748,6 +2748,51 @@
           "https://112.ua/rosia-atakuvala-ukrainu-140-dronami-16-grudna-ppo-zbili-116-bezpilotnikiv-zokrema-53-shahed-205368"
         ],
         "note": "2026-12-15 저녁(18:00)~12-16 아침(08:00 기준) 공격 기준(우크라이나 공군 발표, 잠정치 — 보도 시점 일부 드론이 아직 영공에 남아있던 것으로 보도됨). 러시아가 이스칸데르-M/S-400 탄도미사일과 공격드론 140기(이 중 75기가 제트추진형 샤헤드로 명시 보도)로 공격, 116기(이 중 53기가 제트추진형)를 요격·제압(요격률 약 0.83). 오룔·밀레로보·샤탈로보·쿠르스크·프리모르스코-아흐타르스크·브랸스크(러시아 본토) 및 피점령 크림반도 흐바르디이스케에서 발사. 피격 20개 지점, 잔해낙하 7개 지점 보고. 미사일(이스칸데르-M/S-400) 발사량·요격량 모두 구체 수치가 확인된 1차 출처에 명시되지 않아 missiles 필드는 비움. 피격지역 구체 지명은 확인된 출처에 명시되지 않아 target_areas는 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가, WebSearch 스니펫 교차검증(Censor.NET·5.ua·Radio Svoboda·LB.ua·Fakty.com.ua·Apostrophe·112.ua·UA.news·Inshe.tv 등 다수 우크라이나 매체가 140/116, 75기/53기 제트추진형, 20개 지점 수치 일치 보도)으로 확인."
+      },
+      {
+        "date": "2026-12-17",
+        "attacks_total": 152,
+        "attacks_total_source": "https://www.pravda.com.ua/eng/news/2026/12/17/8068148/",
+        "intercepted_source": "https://www.pravda.com.ua/eng/news/2026/12/17/8068148/",
+        "by_type": {},
+        "composition": {
+          "jet_propelled": {
+            "count": 90,
+            "source": "https://en.lb.ua/news/2026/12/17/55002_overnight_strikes_recorded_19.html"
+          }
+        },
+        "launch_areas": ["Oryol", "Millerovo", "Primorsko-Akhtarsk", "Hvardiiske/Crimea(점령지)"],
+        "target_areas": [],
+        "intercepted": 105,
+        "intercept_rate": 0.691,
+        "sources": [
+          "https://www.pravda.com.ua/eng/news/2026/12/17/8068148/",
+          "https://en.lb.ua/news/2026/12/17/55002_overnight_strikes_recorded_19.html"
+        ],
+        "note": "2026-12-16 저녁~12-17 아침(08:30 기준) 공격 기준(우크라이나 공군 발표). 러시아가 공격드론 152기(이 중 90기가 제트추진형 샤헤드로 명시 보도)로 공격, 105기를 요격·제압(요격률 약 0.69). 오룔·밀레로보·프리모르스코-아흐타르스크(러시아 본토) 및 피점령 크림반도 흐바르디이스케에서 발사. 피격 19개 지점, 잔해낙하 8개 지점 보고. 피격지역 구체 지명은 확인된 1차 출처에 명시되지 않아 target_areas는 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(pravda.com.ua/lb.ua 등 DNS 차단), WebSearch 스니펫 교차검증(Ukrainska Pravda·LB.ua·Censor.NET 등 복수 매체가 152/105 수치, 90기 제트추진형, 19개 지점 보도 일치)으로 확인."
+      },
+      {
+        "date": "2026-12-18",
+        "attacks_total": 192,
+        "attacks_total_source": "https://censor.net/en/news/4039323/air-defense-forces-shot-down-and-suppressed-153-of-192-enemy-uavs-overnight-air-force",
+        "intercepted_source": "https://censor.net/en/news/4039323/air-defense-forces-shot-down-and-suppressed-153-of-192-enemy-uavs-overnight-air-force",
+        "by_type": {},
+        "composition": {
+          "jet_propelled": {
+            "count": 131,
+            "source": "https://en.h.ua/index.php/2026/12/18/russia-launches-192-drones-at-ukraine"
+          }
+        },
+        "launch_areas": [],
+        "target_areas": [],
+        "intercepted": 153,
+        "intercept_rate": 0.797,
+        "sources": [
+          "https://censor.net/en/news/4039323/air-defense-forces-shot-down-and-suppressed-153-of-192-enemy-uavs-overnight-air-force",
+          "https://en.h.ua/index.php/2026/12/18/russia-launches-192-drones-at-ukraine",
+          "https://ua.news/en/war-vs-rf/ppo-zneshkodila-153-iz-192-rosiiskikh-droniv-pid-chas-nichnoyi-ataki"
+        ],
+        "note": "2026-12-17 저녁~12-18 아침(07:30 기준) 공격 기준(우크라이나 공군 발표, 잠정치 — 보도 시점 최대 15기가 아직 영공에 남아있던 것으로 보도됨). 러시아가 공격드론 192기(이 중 131기가 제트추진형 샤헤드로 명시 보도)로 공격, 153기를 요격·제압(요격률 약 0.80). 피격 19개 지점 보고. 발사지역·피격지역 구체 지명은 확인된 1차 출처에 명시되지 않아 launch_areas/target_areas는 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(censor.net 등 DNS 차단), WebSearch 스니펫 교차검증(Censor.NET·en.h.ua·UA.news 등 복수 매체가 192/153 수치, 131기 제트추진형, 19개 지점 보도 일치)으로 확인."
       }
     ],
     "monthly": [
