@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_daily_run": "2026-12-18T22:10:53Z",
+    "last_daily_run": "2026-12-18T22:12:52Z",
     "last_weekly_run": "2026-12-06T22:11:32Z",
     "schema_version": 1
   },
@@ -3741,6 +3741,15 @@
         "source": "https://armyinform.com.ua/en/2026/12/10/half-a-million-russian-drones-never-reached-their-targets-ukraines-defence-forces-results-for-2026/",
         "source_name": "ArmyInform / 우크라이나 국방부(mod.gov.ua) (The Defense Post 등 교차보도, 2026-12-10)",
         "significance": "연간 러시아 드론 소모전에서 우크라이나의 누적 격파량이 50만기를 돌파하는 새로운 통계적 분기점에 도달했음을 보여주며, DELTA·Brave1을 통한 전과 검증 체계가 연중 지속적으로 확대 운용되고 있음을 재확인함. 기종별(고정익/멀티로터 등) 세부 분류 수치는 출처 간 일치하지 않아 이번 항목에는 포함하지 않음(검증 필요)."
+      },
+      {
+        "date": "2026-12-15",
+        "system": "Griffen (Firebolt Engineering)",
+        "event_type": "실전 배치",
+        "detail": "영국-우크라이나 방산 스타트업 Firebolt Engineering이 2026-12-15 발표, 자사의 제트추진 고정익 요격체계 'Griffen'이 실전에서 러시아의 제트추진형 게란-4(Geran-4) 드론 2기를 요격·격추했으며 우크라이나군이 이를 확인했다고 밝힘. 우크라이나 NGO '돌아와 살아있어(Come Back Alive)' 재단이 Griffen 추가 물량을 신규 발주했다고 함께 발표.",
+        "source": "https://resiliencemedia.co/firebolt-jet-powered-c-uas-intercepts-2-geran-4-drones-in-combat/",
+        "source_name": "Resilience Media (Firebolt Engineering 발표 인용)",
+        "significance": "Griffen의 기존 실전 요격 기록(2026-07 샤헤드/게란-2급 최초 요격)에 이어 게란-4 기종에 대한 첫 확인 요격 사례이자 신규 발주로 이어진 구체적 전력화 신호이나, 현재까지 Firebolt 측 발표(Resilience Media 보도) 단일 출처로만 확인되어 독립적 교차검증은 추가로 필요함."
       }
     ]
   },
