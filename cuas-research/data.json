@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_daily_run": "2026-12-18T22:12:52Z",
+    "last_daily_run": "2026-12-19T22:06:53Z",
     "last_weekly_run": "2026-12-06T22:11:32Z",
     "schema_version": 1
   },
@@ -2793,6 +2793,23 @@
           "https://ua.news/en/war-vs-rf/ppo-zneshkodila-153-iz-192-rosiiskikh-droniv-pid-chas-nichnoyi-ataki"
         ],
         "note": "2026-12-17 저녁~12-18 아침(07:30 기준) 공격 기준(우크라이나 공군 발표, 잠정치 — 보도 시점 최대 15기가 아직 영공에 남아있던 것으로 보도됨). 러시아가 공격드론 192기(이 중 131기가 제트추진형 샤헤드로 명시 보도)로 공격, 153기를 요격·제압(요격률 약 0.80). 피격 19개 지점 보고. 발사지역·피격지역 구체 지명은 확인된 1차 출처에 명시되지 않아 launch_areas/target_areas는 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(censor.net 등 DNS 차단), WebSearch 스니펫 교차검증(Censor.NET·en.h.ua·UA.news 등 복수 매체가 192/153 수치, 131기 제트추진형, 19개 지점 보도 일치)으로 확인."
+      },
+      {
+        "date": "2026-12-19",
+        "attacks_total": 155,
+        "attacks_total_source": "https://www.kyivpost.com/post/93426",
+        "intercepted_source": "https://www.kyivpost.com/post/93426",
+        "by_type": {},
+        "composition": {},
+        "launch_areas": [],
+        "target_areas": ["Cherkasy"],
+        "intercepted": 126,
+        "intercept_rate": 0.813,
+        "sources": [
+          "https://www.kyivpost.com/post/93426",
+          "https://www.ukrinform.net/rubric-ato/4196939-russian-ballistic-missile-and-drone-strikes-on-cherkasy-kill-one-and-injure-four-overnight.html"
+        ],
+        "note": "2026-12-18 저녁~12-19 아침 기준(우크라이나 공군 발표). 러시아가 탄도미사일 3발(보로네시 방면 발사로 추정)과 공격드론 155기로 공격, 드론 126기를 요격·제압(요격률 약 0.81). 피격 14개 지점, 잔해낙하 12개 지점 보고. 체르카시주에서 탄도미사일·제트추진형 드론 공격으로 65세 남성 1명 사망, 부상자 수는 매체별로 4~7명으로 엇갈려 보도됨(체르카시 주지사 Ihor Taburets 텔레그램 발표 기준 추후 7명으로 상향). 미사일 요격량, 기종별(제트추진형 등) 세부 수치, 드론 발사지역이 확인된 1차 출처에 명시되지 않아 missiles/composition.jet_propelled/launch_areas는 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가, WebSearch 스니펫 교차검증(Kyiv Post·Ukrinform·Interfax-Ukraine·Heyday·World Today Journal·Burgasmedia 등 복수 매체가 155/126 드론 수치, 탄도미사일 3발, 피격 14개 지점 보도 일치)으로 확인."
       }
     ],
     "monthly": [
