@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_daily_run": "2026-12-20T22:09:11Z",
+    "last_daily_run": "2026-12-21T22:12:00Z",
     "last_weekly_run": "2026-12-06T22:11:32Z",
     "schema_version": 1
   },
@@ -490,6 +490,18 @@
         "confidence": "중간",
         "status": "검증 필요",
         "note": "기존 로그(2026-08 HUR 월 Geran-4/5 약 3,000기 생산 보도)의 연속선상에서, 러시아가 2027년 목표로 제시한 제트추진형 일일 발사량(최소 200기)과 전체 생산능력 전망치(최대 500기/일)가 처음 공식 발언으로 제시됨. 우크라이나 공군 대변인 추정(약 100~110기/일)과 비교하면 약 2배 수준의 증강 계획 — 아직 계획·전망 단계이며 실제 달성 여부는 미확인. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(kyivindependent.com·militarnyi.com DNS 차단), WebSearch 스니펫 교차검증(Kyiv Independent·Militarnyi EN/UA·Gordonua·Slovoidilo·ua.news 등 복수 매체가 200기/2027년, Geran-4/5 양산 개시 수치 일치 보도)으로 확인."
+      },
+      {
+        "date": "2026-12-15",
+        "variant": "Geran-5",
+        "field": "baseline_new",
+        "old_value": null,
+        "new_value": "The War Zone(TWZ) 보도(2026-12-15)에 따르면, 러시아가 Geran-5 계열의 또 다른 신규 하위변종 'Pelargonia'(대통령실 자문관 Serhii 'Flash' Beskrestnov는 12/14 'Pelargonium'으로 표기)를 도입한 것으로 추정됨. 탄두 중량이 기존 baseline Geran-5(90kg)의 2배를 넘는 약 200kg(441lb)으로 보도되어 통상적인 순항미사일급 탄두에 근접하며, 기수부에 카메라·머신비전 기반 전자광학(EO) 유도체계를 탑재한 것으로 알려짐. 러시아 국방부와 군사블로거는 12/12 Geran-4/5 Seeker 계열 드론이 헤르손주 안토니우스키(Antonivskyi) 교량 잔해를 타격했다고 주장했으며, 이후 공개된 영상이 이 'Pelargonia' 변종이 이미 파괴된 교량 잔해를 타격하는 장면으로 추정되고 있음(시험 타격 가능성 제기). 일부 러시아측 소식통은 최고속도 최대 600km/h를 주장하나 미검증.",
+        "new_source": "https://www.twz.com/air/russias-new-geran-5k-pelargonia-heavy-warhead-jet-drone-reportedly-used-against-kherson-bridge",
+        "new_source_name": "The War Zone (TWZ) / United24 Media / dev.ua (Business Insider 인용)",
+        "confidence": "낮음",
+        "status": "검증 필요",
+        "note": "기존 로그(2026-10-23 'K5-K' 후퇴익/다이아몬드익 변종, 2026-11-09 HUR 공식 분해분석 'K5-K' 소형화 변종·전장 약 4m)와는 별개의 신규 변종으로 TWZ가 명시적으로 구분 — 'Pelargonia'는 탄두 중량 증대(약 200kg, 기존 K5-K 90kg의 2배 이상)에 초점을 둔 변종으로 추정됨. 수치는 대부분 러시아측 텔레그램 채널·군사블로거 주장에 근거하며 우크라이나 군·정보당국(DIU/HUR)의 공식 확인은 아직 없음(TWZ 명시) — baseline 미반영, 로그만 기록. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(twz.com DNS 차단), WebSearch 스니펫 교차검증(TWZ·United24 Media·dev.ua·Verkkouutiset 등 복수 매체가 200kg 탄두, Pelargonia/Pelargonium 명칭, 안토니우스키 교량 보도 일치)으로 확인."
       }
     ]
   },
@@ -2827,6 +2839,23 @@
           "https://en.h.ua/index.php/2026/12/20/russia-launches-311-drones-in-ukraine-attack"
         ],
         "note": "2026-12-19 저녁~12-20 아침(07:30 기준) 공격 기준(우크라이나 공군 발표, 잠정치 — 보도 시점 최대 약 60기가 아직 영공에 남아있던 것으로 보도됨, 일부 매체(MSN)는 발사량을 310기로 보도). 러시아가 샤헤드 계열 공격드론(이 중 125기가 제트추진형으로 명시 보도)과 게르베라(Gerbera)·파로디야(Parodiya)형 기만체 등 총 311기로 공격, 230기를 요격·제압(요격률 약 0.74 — 아직 공중에 남은 물량이 있어 최종 수치는 상향될 가능성). 피격 12개 지점, 잔해낙하 5개 지점 보고. 발사지역·피격지역 구체 지명이 확인된 1차 출처에 명시되지 않아 launch_areas/target_areas는 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(en.lb.ua/en.h.ua/msn.com 등 DNS 차단), WebSearch 스니펫 교차검증(LB.ua·h.ua·MSN·intelmapper.com 등 복수 매체가 311/310 수치, 230기 요격, 125기 제트추진형, 12개 지점 보도 일치)으로 확인."
+      },
+      {
+        "date": "2026-12-21",
+        "attacks_total": 126,
+        "attacks_total_source": "https://censor.net/en/news/4039712/nighttime-attack-on-ukraine-on-december-21-air-defense-forces-shot-down-and-neutralized-101-enemy",
+        "intercepted_source": "https://censor.net/en/news/4039712/nighttime-attack-on-ukraine-on-december-21-air-defense-forces-shot-down-and-neutralized-101-enemy",
+        "by_type": {},
+        "composition": { "jet_propelled": { "count": 113, "source": "https://en.h.ua/index.php/2026/12/21/russia-launches-126-drones-ukraine" } },
+        "launch_areas": ["Oryol", "Millerovo", "Hvardiiske/Crimea(점령지)"],
+        "target_areas": ["Dnipropetrovsk"],
+        "intercepted": 101,
+        "intercept_rate": 0.802,
+        "sources": [
+          "https://censor.net/en/news/4039712/nighttime-attack-on-ukraine-on-december-21-air-defense-forces-shot-down-and-neutralized-101-enemy",
+          "https://nv.ua/ukr/ukraine/events/rosiya-atakuvala-126-udarnimi-bpla-protipovitryana-oborona-zbila-101-dron-50669725.html"
+        ],
+        "note": "2026-12-20 저녁(18:00)~12-21 아침(07:30 기준) 공격 기준(우크라이나 공군 발표, 잠정치 — 보도 시점 일부 드론이 아직 영공에 남아있던 것으로 보도됨). 러시아가 샤헤드(이 중 113기가 제트추진형으로 명시 보도)·게르베라 공격드론과 파로디야형 기만체 등 총 126기로 공격(오룔·밀레로보(러시아 본토) 및 피점령 크림반도 흐바르디이스케에서 발사), 101기(이 중 88기가 제트추진형)를 요격·제압(요격률 약 0.80). 피격 10개 지점, 잔해낙하 5개 지점 보고. 드니프로페트로우스크주 3개 구역에서 드론 공격으로 가옥 3채·부속건물·민간사업장 피해 보고(별도 교차보도). 환경 네트워크 제약으로 WebFetch 직접 열람 불가, WebSearch 스니펫 교차검증(Censor.NET·NV.ua·Fakty.com.ua·Slovoidilo·Gazeta.ua·en.h.ua 등 복수 매체가 126/101 수치, 113기/88기 제트추진형, 10개 지점 보도 일치)으로 확인."
       }
     ],
     "monthly": [
@@ -3748,6 +3777,15 @@
         "source": "https://www.suasnews.com/2026/11/droneshield-achieves-initial-operational-capability-for-layered-counter-uas-solution-supporting-jiatf-401/",
         "source_name": "sUAS News",
         "significance": "고정식 다층 대드론체계가 설치를 넘어 실제 임무수행 단계(IOC)에 도달한 구체적 사례로, 미 본토방위 C2 체계(JIATF-401)와 상용 레이더·RF·ECM 통합이 실가동 단계에 진입했음을 보여준다."
+      },
+      {
+        "date": "2026-12-04",
+        "system": "STING S(Wild Hornets)",
+        "event_type": "체계 구축",
+        "detail": "Wild Hornets가 2026-12-04 신형 고속 요격드론 'STING S'의 제한적 양산(limited serial production)을 개시했다고 발표(Forbes.ua·Censor.NET·NV.ua 등 보도). 기존 2026-09-21/22 로그의 실전시험(제트추진 게란-4급 약 10기, 다수의 게란-5 격추) 단계를 넘어 실제 양산 단계로 진입했으며, 회사 측은 원조 STING과는 별개의 신제품으로 제트추진 표적 요격에 특화됐다고 재확인.",
+        "source": "https://forbes.ua/news/diki-sersni-zapuskaiut-obmezene-seriine-virobnictvo-perexopliuvaca-sting-s-iakii-zbivaje-gerani-4-i-gerani-5-04122026-44309",
+        "source_name": "Forbes Ukraine (Wild Hornets 발표 인용, 2026-12-04) / Censor.NET / NV.ua",
+        "significance": "제트추진 샤헤드/게란 대응 요격드론이 시험 단계를 넘어 실제 양산 단계로 전환된 구체적 사례로, 기존 로그(2026-09-22 '약 1개월 내 양산 계획')에서 약 2.5개월 뒤 실제로 양산이 개시됐음을 확인 — 제트추진 드론 요격 전력 확충의 구체적 진전을 보여줌."
       },
       {
         "date": "2026-12-06",
