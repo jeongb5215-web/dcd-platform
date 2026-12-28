@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_daily_run": "2026-12-26T22:12:33Z",
+    "last_daily_run": "2026-12-28T22:07:00Z",
     "last_weekly_run": "2026-12-06T22:11:32Z",
     "schema_version": 1
   },
@@ -2926,6 +2926,39 @@
           "https://unn.ua/en/news/the-ceasefire-is-over-russia-struck-with-ballistic-missiles-up-to-79percent-of-jet-powered-drones-destroyed"
         ],
         "note": "미국 중재 48시간 크리스마스 휴전(2026-12-23 23:01~12-25 23:01 키이우 현지시각)이 종료된 직후(약 1시간 후) 러시아가 탄도미사일(이스칸데르-M/S-400/KN-23, 보로네시·브랸스크 방면에서 발사 — 발사 수량은 출처별로 불명확/상충: 젤렌스키 대통령은 11발이라 언급했으나 공군 발표에는 구체 수치가 없어 미검증)과 샤헤드·게르베라·파로디야형 공격드론 73기(이 중 57기가 제트추진형)로 재공습, 23:00(12/25)~08:30(12/26) 기준 56기를 요격·제압(약 15기는 보도 시점까지 영공에 잔류 — 잠정치, 요격률 약 0.77). 키이우에서 미사일이 열병합발전소를 타격해(젤렌스키 대통령은 북한산 미사일이라 주장, 러시아 국방부는 우크라이나군 지원용 발전소 타격이라고 주장) 드니프로강 좌안 및 우안 일부 단수, 1명 사망·13명 부상 보고. 빈니차·테르노필에서도 주거시설 피해 및 전력·수도 차질 발생(테르노필 1명 부상). 러시아 국방부는 같은 밤 우크라이나 드론 87기를 격추했다고 반대 주장. 전술적 전환점으로 기록 — 48시간 휴전 종료 직후 즉각적인 대규모 재공습으로, 미국 중재 휴전 체제의 지속가능성에 의문을 제기함. 참고: 같은 날 07:00~18:30에는 별도의 주간 공습(드론 약 187기, 18:30 기준 146기 요격·제압, 22개 지점 피격, 약 20기 잔류·공습 진행중 — en.h.ua/ukrinform.net 보도)이 추가로 발생했으나, 본 항목의 야간 공습과 별개 집계 구간이며 18:30 시점까지도 미완결 상태였던 잠정치라 attacks_total/intercepted에는 합산하지 않음(확정 집계가 나오면 향후 별도 반영 예정). 환경 네트워크 제약으로 WebFetch 직접 열람 불가, WebSearch 스니펫 교차검증(Ukrainska Pravda·UNN·NPR·Kyiv Post·Fox News·Al Jazeera·France24·Ukrinform·en.h.ua 등 복수 매체가 73기/57기 제트추진형/56기 요격, 미사일 종류, 사상자, 단수 피해 보도 일치)으로 확인."
+      },
+      {
+        "date": "2026-12-27",
+        "attacks_total": 229,
+        "attacks_total_source": "https://www.ukrinform.net/rubric-ato/4199235-air-defenses-down-192-drones-in-russian-overnight-attack-on-ukraine.html",
+        "intercepted_source": "https://www.ukrinform.net/rubric-ato/4199235-air-defenses-down-192-drones-in-russian-overnight-attack-on-ukraine.html",
+        "by_type": {},
+        "composition": {},
+        "launch_areas": [],
+        "target_areas": [],
+        "intercepted": 192,
+        "intercept_rate": 0.838,
+        "sources": [
+          "https://www.ukrinform.net/rubric-ato/4199235-air-defenses-down-192-drones-in-russian-overnight-attack-on-ukraine.html"
+        ],
+        "note": "2026-12-26 저녁~12-27 아침(08:00 기준) 공격 기준(우크라이나 공군 발표, 잠정치). 러시아가 공격드론 229기로 공격, 192기를 요격·제압(요격률 약 0.84). 기종별 세부 구성·발사지역·피격지역은 확인된 출처에서 명확히 확인되지 않아 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(ukrinform.net DNS 차단), WebSearch 스니펫 인용으로 확인 — 교차검증 가능한 2차 출처가 충분히 확보되지 않아 추가 확인 필요."
+      },
+      {
+        "date": "2026-12-28",
+        "attacks_total": 197,
+        "attacks_total_source": "https://censor.net/en/news/4040869/russian-nighttime-attack-ukrainian-air-defense-shot-down-and-neutralized-165-drones",
+        "intercepted_source": "https://censor.net/en/news/4040869/russian-nighttime-attack-ukrainian-air-defense-shot-down-and-neutralized-165-drones",
+        "by_type": {},
+        "composition": {},
+        "launch_areas": [],
+        "target_areas": ["Kyiv", "Kherson"],
+        "intercepted": 165,
+        "intercept_rate": 0.838,
+        "sources": [
+          "https://censor.net/en/news/4040869/russian-nighttime-attack-ukrainian-air-defense-shot-down-and-neutralized-165-drones",
+          "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv"
+        ],
+        "note": "2026-12-27 저녁~12-28 아침(08:00 기준) 공격 기준(우크라이나 공군 발표, 잠정치 — 보도 시점까지 최대 10기가 영공에 잔류해 집계 진행 중이었음). 러시아가 공격드론 197기로 공격, 165기를 요격·제압(요격률 약 0.84). 피격 15개 지점, 잔해낙하 14개 지점 보고. 키이우에서 드론이 공가옥·도로를 타격하고 정전이 발생했으며, 헤르손시 및 인근 지역 기반시설 피격으로 정전 발생. Euronews 등은 이번 공습으로 전국에서 최소 4명이 사망했다고 보도(헤르손주에서는 별도로 전날 24시간 기준 2명 부상 보고). 러시아 국방부는 같은 밤 우크라이나 드론 198기를 격추했다고 반대 주장. 기종별 세부 구성·발사지역은 확인된 출처에 명시되지 않아 비움. 환경 네트워크 제약으로 WebFetch 직접 열람 불가(censor.net·euronews.com DNS 차단), WebSearch 스니펫 교차검증(Censor.NET·Euronews·Ukrinform·NewsUkraine.rbc.ua·MLQ.ai 등 복수 매체가 197/165 수치 일치 보도)으로 확인."
       }
     ],
     "monthly": [
