@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_daily_run": "2026-12-30T22:12:32Z",
+    "last_daily_run": "2027-01-01T22:09:36Z",
     "last_weekly_run": "2026-12-06T22:11:32Z",
     "schema_version": 1
   },
@@ -3958,6 +3958,16 @@
         "source": "https://resiliencemedia.co/firebolt-jet-powered-c-uas-intercepts-2-geran-4-drones-in-combat/",
         "source_name": "Resilience Media (Firebolt Engineering 발표 인용)",
         "significance": "Griffen의 기존 실전 요격 기록(2026-07 샤헤드/게란-2급 최초 요격)에 이어 게란-4 기종에 대한 첫 확인 요격 사례이자 신규 발주로 이어진 구체적 전력화 신호이나, 현재까지 Firebolt 측 발표(Resilience Media 보도) 단일 출처로만 확인되어 독립적 교차검증은 추가로 필요함."
+      },
+      {
+        "date": "2026-12-24",
+        "system": "델타체계(DELTA) - Target Hub",
+        "event_type": "체계 구축",
+        "detail": "우크라이나 국방부가 2026-12-23 총사령관 미하일로 드라파티 명의 명령 서명을 발표(2026-12-24 ArmyInform·KMU·mod.gov.ua 등 보도). 2027-01-15부로 계획표적(planned targets) 정보와 타격결과 보고를 DELTA 체계의 'Target Hub' 모듈을 통해서만 수집·제출하도록 의무화하며, 기존의 개별·문서식 보고 방식을 대체한다고 발표. Target Hub는 이미 8공수강습군단·20군단 등에서 실전 시험을 거쳤으며, 국방차관 올렉시 레바는 '표적 데이터를 한 번만 입력하면 모든 단계의 지휘관이 전체 상황을 볼 수 있어 중복을 없앤다'고 설명.",
+        "source": "https://armyinform.com.ua/en/2026/12/24/tested-in-the-corps-and-now-being-rolled-out-ukraines-armed-forces-will-manage-targets-in-deltas-target-hub-module/",
+        "source_name": "ArmyInform / 우크라이나 국방부(mod.gov.ua·kmu.gov.ua) (The Defense Post 등 교차보도, 2026-12-24)",
+        "significance": "기존 로그(2026-12-10 DELTA/Brave1 격파량 통계)에 이어, DELTA 체계가 전과 집계를 넘어 전 군 단위의 표적관리·타격보고 단일창구로 제도화되는 구체적 전환점 — 2027-01-15 의무화 시점이 명시된 최초의 공식 일정으로, C4I 통합체계가 현장 실증 단계에서 전군 표준절차 단계로 이행했음을 보여줌.",
+        "note": "정부 발표·정부 산하 매체(mod.gov.ua, kmu.gov.ua, armyinform.com.ua) 및 이를 재인용한 The Defense Post 보도로 교차확인. 독립 언론의 별도 검증 보도는 확인되지 않음. 2027-01-15 의무화 시행 여부는 아직 도래하지 않은 시점이라 확인 불가."
       }
     ]
   },
